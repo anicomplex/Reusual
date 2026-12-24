@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# 驱动文件要与 manifest.json 里的 SHA256 一致，禁止任何换行转换
+drivers/** -text
+*.png binary
+*.ico binary

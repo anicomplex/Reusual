@@ -1,0 +1,2124 @@
+{
+  "project": "Reusual",
+  "schema": 2,
+  "generated_from": [
+    "2026-07-28 14:06:59",
+    "2026-07-28 14:07:02"
+  ],
+  "purpose": "Core drivers only. Standalone installers omitted.",
+  "packages": [
+    {
+      "id": "intel-ax200-bluetooth",
+      "category": "bluetooth",
+      "name": "Intel AX200 无线蓝牙驱动",
+      "vendor": "Intel Corporation",
+      "version": "24.10.0.4",
+      "hardware": "USB\\VID_8087&PID_0029",
+      "root": "drivers\\intel_ax200_bluetooth_24.10.0.4",
+      "inf": "drivers\\intel_ax200_bluetooth_24.10.0.4\\extracted\\drivers\\ibtusb\\CCP\\Win10_UWDRelease\\x64\\ibtusb.inf",
+      "installer": "drivers\\intel_ax200_bluetooth_24.10.0.4\\installer\\BT-24.10.0-64UWD-Win10-Win11.exe",
+      "installer_url": "https://downloadmirror.intel.com/874350/BT-24.10.0-64UWD-Win10-Win11.exe",
+      "support_page": "https://www.intel.com/content/www/us/en/download/874349/intel-wireless-bluetooth-driver-for-intel-wi-fi-6-ax200.html",
+      "files": [
+        {
+          "relative_path": "drivers\\intel_ax200_bluetooth_24.10.0.4\\extracted\\drivers\\ibtusb\\CCP\\Win10_UWDRelease\\x64\\ibtusb.cat",
+          "length": 11497,
+          "last_write_time": "2025-11-18 06:01:12",
+          "sha256": "54C2498E6DA9A49ACA60B094B7C4982157516129DB48AD7D3129DBF72E8A09EB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\intel_ax200_bluetooth_24.10.0.4\\extracted\\drivers\\ibtusb\\CCP\\Win10_UWDRelease\\x64\\ibtusb.inf",
+          "length": 37802,
+          "last_write_time": "2025-11-18 06:01:12",
+          "sha256": "7A71DC05F22248F6B20C0A9C33732282DAF7E520955D49CAE3FEC34463A7D8B8",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\intel_ax200_bluetooth_24.10.0.4\\extracted\\drivers\\ibtusb\\CCP\\Win10_UWDRelease\\x64\\ibtusb.sys",
+          "length": 1729480,
+          "last_write_time": "2025-11-18 06:01:12",
+          "sha256": "D6BDF9B0AD12C9266860BF173AAC84D7A2792C03759C6EB117389023FE8DF596",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hp-cp1020-driverstore",
+      "category": "printer",
+      "name": "HP LaserJet CP1020/CP1025 打印驱动",
+      "vendor": "Hewlett-Packard",
+      "version": "DriverStore 2015",
+      "hardware": "USBPRINT\\Hewlett-PackardHP_La4C5D / VID_03F0",
+      "root": "drivers\\hp_cp1025_cp1020",
+      "inf": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\CP1020.INF",
+      "installer": "drivers\\hp_cp1025_cp1020\\installers\\LJCP1025_Series_Full_Solution_Ver4_2.exe",
+      "installer_alt": "drivers\\hp_cp1025_cp1020\\installers\\HP_LaserJet_CP1025_HB-pd-zhcn.exe",
+      "installer_url": "",
+      "support_page": "https://support.hp.com/cn-zh/drivers",
+      "files": [
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\CP1020.CAT",
+          "length": 140400,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "158E472B1FA906C02B56D81F200B2129C2DED61647280BEC25FB2377351D68B8",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\CP1020.INF",
+          "length": 20182,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "FB79137D45CFDCDCBA42DF568997E20BEA175869B5D93075972AADBD7A9098A3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\hpbcoins32.dll",
+          "length": 253768,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "28073BC22555913FDD7346CC956F0E9AD14FB1AB52F0999324B7A12DB001C3E1",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\hpbcoins64.dll",
+          "length": 326984,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "221E73282A96058507437A9126DE63697506212D7F1B6ADE41C445E47D085DAE",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\HPCP1020SU.VER",
+          "length": 55,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "549E60CED6853E48C8FF2B43A8F4EE5F163CC883B815D1E421FA6648BAA8211B",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\hppccompio.dll",
+          "length": 176192,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "9669525C3BEA59942B6B7D0B90CE7306B743FCC93939559445E4D7964353340D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\hppdcompio.dll",
+          "length": 202304,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "81C4330650A6EA2AC7A78F4C1A671BAEAF64241F56A84BD16C8E933144F966E5",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\HPSSDEF.CSS",
+          "length": 24772,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "8138BA0D36A460C519559B7D5EE677D2ACBB1C6EF2ACB03FFCF78F64A1CA6F58",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\HPSSSIG.GIF",
+          "length": 2944,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "CC2A58BB213ACC385612759AAE47A977BFAD23700D9463557BEA85A01B97F5BB",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\HPCP1020.chm",
+          "length": 16593,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "F7847B07E0BAA330C399EA4ABCA945E3705F7A51AF177593D498A294DDA99CFD",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\HPCP1020SD.SDD",
+          "length": 3657,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "2AB7E37377199F2E02289D25BAD1CD6A0507B4FCE4A4129FE6259A2D1513BB06",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\HPCP1020SU.ent",
+          "length": 30776,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "D51622F79C25C39715DF8152426CF13D88C6FAACE8A52B3F72B53758F76797D3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\HPSSOSS.HTM",
+          "length": 4073,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "F404C3C0ABC2050CD10686A900A866A6743DFDCB7027D3AFE7A6B3AC1A357242",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "39E933B5EABD0108CDA4C5BE8CA22E54B2127A680234EB8EE0AD1F72F1F3D59F",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "D613F42CC46823267A176FB07AF6F8C43CC0906912A80542F717B45474E648E3",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Arabic\\zsmerrstrings.dll",
+          "length": 208880,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "9391C7F8F57D61123A0C9F8E10DEAB2981D0415F08CCA1E310AB89DB3EE300B4",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\HPCP1020.chm",
+          "length": 16671,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "CF557D61AEDBD3408FF8882DD1063C0AF41A7015DAD379F03DC2DEDEB235FDF3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\HPCP1020SD.SDD",
+          "length": 3755,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "21058AD2809C0DFA68C9DCF0DDEC60FA3CDDAFAF1D38E0F447B613DA486FE6DC",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\HPCP1020SU.ent",
+          "length": 32924,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "78FBE997A95D754DEC5823D3EEF4617F91BDA307272790BA1CEE70FC80ADABE2",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\HPSSOSS.HTM",
+          "length": 3784,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "99EAF5E069C8F54C13A9B9C5E85A2D596DBB6A788FD84AFE5AF7B26E7A91A976",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "582898BA02FEE74FF3E391D5E643CAA96C210488A462C8ED03B45B2FB09F4630",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "D0C4BDFB88644771C81D8A1ECAAEA99DB0435AC777A4A3AA6D8486EB0AA52DBB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Catalan\\zsmerrstrings.dll",
+          "length": 214000,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "DBE87FAB5E058A7AE2BF9761FF17A796DB77FE9AAEC149EF883242EE670CE9AF",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\HPCP1020.chm",
+          "length": 16997,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "DC7E1C680736657B260A13BEB359E510DE7B7A944BD58612AE292F5A12C129B8",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\HPCP1020SD.SDD",
+          "length": 3703,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "AD7747FF6F4C29F48B5A2A56A3F045D31456C580FCD384BA1EB5CD3AC948615B",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\HPCP1020SU.ent",
+          "length": 31318,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "C03B92C8F2661B974109ACB100E78D78AA3286E60248BF0DA9BF0F6CF6CCF02E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\HPSSOSS.HTM",
+          "length": 3798,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "74D58032BD695269EAC965CC3171FD2472C2E04F1A61E55BF7E252D284998956",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "5BA43CE9D167DE319F259E622F48AFDD2CC52FE56435CC25F60732395C43E812",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "A766CAC3C91015224130CD96728C3146D7C0777972382D830BCE505CE3717CE9",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Cestina\\zsmerrstrings.dll",
+          "length": 211952,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "7D708C2B0A80C1A17963E83F58284E5EB0D3654B8A8DBBB66D02DAA6CF7C41AA",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\HPCP1020.chm",
+          "length": 16373,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "9558473F5466A7C027E90A1F2E1B56E6F5F2B5184BC00B778913B8E32E5FF5F0",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\HPCP1020SD.SDD",
+          "length": 3784,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "15B4568DC764617C3CBAD4015038DBFC58A621F8E3C99D053BD4F386FB2EBBCA",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\HPCP1020SU.ent",
+          "length": 32278,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "C9C7B67D9DBD65DA6348D014FBE2F90E11BABCCA547DA809A2B56C957DBA9489",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\HPSSOSS.HTM",
+          "length": 3733,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "1C2191D697EA85DF458B6118434A8CC55055EB1FE459F9385F28A643867DF66A",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "9D10231CEDF01533FDDB98E6A438D67D31DA690736E368D51E72D162F00FCCBB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "082D252572C3EF48451756AF554B89EB78CAC78B4B80DA3080E75D9F945F59C3",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Dansk\\zsmerrstrings.dll",
+          "length": 210928,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "BFC823DE600731DC21DD56391BEEA13B7C7306585C490C67C3EAF6E71306FF5B",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\HPCP1020.chm",
+          "length": 17071,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "13B6DB8021778C0C3BADB40BA0BFF33F4ADECABDB399EAE397AFAFA4E086EE59",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\HPCP1020SD.SDD",
+          "length": 3728,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "DF0F0542AF9E5EEC7BAB5D21D78A7AE06FE4095DD8DA2681AEDE2C1131C49516",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\HPCP1020SU.ent",
+          "length": 32648,
+          "last_write_time": "2015-12-21 21:27:24",
+          "sha256": "C177C771DEABAE59FF15BDECD7BCE4643A37499DD0689D9184FB829EA66EA6F3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\HPSSOSS.HTM",
+          "length": 3881,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "B055D29E67D3D1FA15575859169CC8CA54BF151224DD4CBBF51154E4EE5BC67E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "D2F0B00A0B652318A6558333759AB4C78E18D37AE5BC7A0E5D4CDB116C620222",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "54C57CCC07541410F7F2AEDC16F5C64092ABFEE5FF42F7C2120012406EF5B178",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Deutsch\\zsmerrstrings.dll",
+          "length": 215536,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "69AE838B65EB4DC3FE5B2DB76E7196169DD584365598A89539AC315B0790B021",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\drv.x64\\HPCP1020GC.DLL",
+          "length": 1245680,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "16CECE939369BC361D3E883D4ABB4A4F95F67798DFEA708C0F018E447148BD2E",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\drv.x64\\HPCP1020LM.dll",
+          "length": 137712,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "DC4EB130C03FA70143BD1B1D3FBD3089750278963ED08B9BF6C4F5FD1FDFA949",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\drv.x64\\HPCP1020PP.DLL",
+          "length": 73712,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "11020266B2692415F15A6DD63C724654F26934C713E9FB1D38607F5CF5BBF1DD",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\drv.x64\\HPCP1020PQ.DLL",
+          "length": 4639728,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "E24F57418F8767DA2BBA6B21973FB88359A01913C0406931B9C261CCC8A2F406",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\drv.x64\\HPCP1020SD.DLL",
+          "length": 526832,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "3600FDEB80FC8277F3E9E7E7DE05DF2BA67C19006E331FAC934F786C9721066B",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\drv.x64\\HPCP1020SU.DLL",
+          "length": 2502640,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "80DBD63F7EA12D4167129CD6C38E7A3FFA36539CDC64AE8FE90ED0BC237E6689",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\HPCP1020.chm",
+          "length": 16091,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "992BDC252F6CA94F99E5C05986F94D01CD90FBE0C932A2EAC89FA18B30E30FD5",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\HPCP1020SD.SDD",
+          "length": 3441,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "FD2241AA84E30F32B39E59C6FB17F59AE4692B736BB9FE29D7E1E72190870E2C",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\HPCP1020SU.ent",
+          "length": 30256,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "6AD8CFBBA3547AA15CE06F5C86414ADD7A0D719910DD54E8F5ED9F6B2781294A",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\HPSSOSS.HTM",
+          "length": 3810,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "6E0DFD83E746D6096C1DDC4E0FA04342D7E9431E7BCFC548FC6226886EDCE9B3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "159702219B168EB149C619324E9C0C00E3373A92EFB0930F2A3C82B5827DD1A9",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\zsmdlgstrings.dll",
+          "length": 194544,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "0018882077B55DBD9F2AFF4C6AE1EAB876DDAD1E251707DD4525EF8AF77B73DB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\English\\zsmerrstrings.dll",
+          "length": 209392,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "1FAEAFF74AF28262296D0C240524D9EAFF83A9CE15BCF7FEF421506183452BFC",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\HPCP1020.chm",
+          "length": 16717,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "743A476522C20822741075EAAB6E6CC4893A5AF695588805CD1C676A6D99ED68",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\HPCP1020SD.SDD",
+          "length": 3624,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "5B5AE801EAD09BD07871545CB19FBD0CC1E2215587B66C5149114AFD35165CC7",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\HPCP1020SU.ent",
+          "length": 32782,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "B607DE57FE5F19534E6A07F2ED564A41F32D4BF0972DCAEDFF2C2CB2E24144F4",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\HPSSOSS.HTM",
+          "length": 3826,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "B3026AF6F6C2E88134AEFDF1A123823F5133684DCE0401D2CEDD8BFA1EC6AA51",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "703040381F75E50CB126F2DA52F4DCFCF9183F34A7B9658807A860460EDA8945",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "A2413B11782CCA5C81C4F6E3FAED08824D4A1FFE16803BE2FD5B44B55C60F0C6",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Espanol\\zsmerrstrings.dll",
+          "length": 213488,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "EFE8BF4FA6C027253E553AC58E8A9494EF8499E42AA74EE3FFAD5E89303FB708",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\HPCP1020.chm",
+          "length": 16863,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "62417047318D928CE858B52B0D325A8E293944704A0D95D8438D858C743F155A",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\HPCP1020SD.SDD",
+          "length": 3600,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "4B5BBC5AB7EA66D5D5925C149C254624CEE591AC4E678B91F5C893E6D150AF91",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\HPCP1020SU.ent",
+          "length": 32524,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "A96615F38D0275BAE58AF94D7213BD410F69E7742AEBB529A6DD91DDA7A7A102",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\HPSSOSS.HTM",
+          "length": 3889,
+          "last_write_time": "2015-12-21 21:27:26",
+          "sha256": "3117F7E6B166A3D61316D11BBFE8E952B444841FFBB1E856DAA72F98EF823492",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "33610B9492C61FED6B0F6B88E4A5F4D26124E6EC4A527D9A998F4F25F3ADE52D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "EA30A455DD725B4682A91F5827380CACDE17CE1962432709AF28024EE8C86196",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Francais\\zsmerrstrings.dll",
+          "length": 212464,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "8B88AA8700218089654B1F01CE5ED1D8FFB1992DF8F5FB729894FDD8C5E38A00",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\HPCP1020.chm",
+          "length": 17655,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "59B5BADCF6FFF05D9BFF9874A16D7FC772CF10FACD3981C44FBDB44B775AA13E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\HPCP1020SD.SDD",
+          "length": 3592,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "9D69624451A12E080C51435CAD25E68E50220A278ED404EADDA9A70C74EF0BE0",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\HPCP1020SU.ent",
+          "length": 33266,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "77FE03032C9823A582C1622F6BD5D172C5F17C4D9FA6823E00387C3A12870524",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\HPSSOSS.HTM",
+          "length": 4443,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "F2318CA66721465B5C7D512C11E7F1309C38AEBCA70C1A857261FFB5A6E9A9CB",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "FE7A4E9A48CF96004A0D73CA8FFBCD79148AA6A0C4B8A86C58E39587ED0EC0C5",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\zsmdlgstrings.dll",
+          "length": 196080,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "3928E6CE897A9407539F9BA23F7176CCE900381D2BD9E6780768BE0DA0483BB6",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Greek\\zsmerrstrings.dll",
+          "length": 214000,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "EFE380AA5B258534AB599F558222241F8FF37B2AB51440C90324165DA4775046",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\HPCP1020.chm",
+          "length": 16217,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "E0701860DF3775A63732AC5ABE6431A84733C802CEAAFC624D8363DD39FEE8DD",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\HPCP1020SD.SDD",
+          "length": 3530,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "671FAE675B580A9F9B5E0BA1ECDAE4AA2470A2B01F869095F0901A096CE4E25C",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\HPCP1020SU.ent",
+          "length": 29462,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "AAD009052223DCE739F245CA58FF47A51C1EEBD375AAAE23059FD3D390A29A1C",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\HPSSOSS.HTM",
+          "length": 3945,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "ECCB862B9AAE9D70330749D551124350BB883A647EC84D98FB64838528E27752",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "15D74D8DBC7A4DB1DE981273B486649B54EA10DEE84082D59D37E30EDFF6B0CC",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\zsmdlgstrings.dll",
+          "length": 194032,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "505D1EBE257A0944694DEA4EF136F042B4326CDDCE8A3344EB59C3EBE15AC78D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hebrew\\zsmerrstrings.dll",
+          "length": 206832,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "BAAF5DDCDC7B1ADD6E82F2D8834306F5D16F93A3F23F15A82CC413F6A6F512FB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\HPCP1020.chm",
+          "length": 16679,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "FBBCD5DDCAA2EE1F3F3039FBA7D717947DB7F9128BF979D5811CC5349A937E99",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\HPCP1020SD.SDD",
+          "length": 3690,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "0D2C32EB24A123489DA98F6DA3F06A7620952177253F90D1B4DC2FE7C41DD2C3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\HPCP1020SU.ent",
+          "length": 32000,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "44667A4EB3D21F024B184F529A41CA0E4B5CAA2FA9ADD58FE4900F5AAE331A07",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\HPSSOSS.HTM",
+          "length": 3693,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "9ADEFF82943569F13F02864A47D1C46EFD30915C7F80E2DDBCD39DE3B05D8668",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "610415AD97FB5E1A80ED7878E1EE5D0BAFD5A4BC4BF3DA919F399E709A2DAE1D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "6C66FF6E2D50EDFA615D962B53EF055BA7F4314E3530110EB484A03A16DDCD2C",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Hrvatski\\zsmerrstrings.dll",
+          "length": 214000,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "269AFD3753500899E6E74CD04CA09E2E5DE6F42870233FBF3299B996E0F01622",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\HPCP1020.chm",
+          "length": 16459,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "21C78D6B0F5C122A4E2A6E1CD9CD7D514073DD9224A6CD49B9BE48D1A7F3AD61",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\HPCP1020SD.SDD",
+          "length": 3505,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "8026F39022EF11D6F15B104CC0AA4B3FD3BF3B74873595A31D16932020FB1756",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\HPCP1020SU.ent",
+          "length": 31238,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "3EFE2FC7768F380C553EDB2EDA5C0CD3B84F49BDC8ACA681A4CC156D80B90A94",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\HPSSOSS.HTM",
+          "length": 3759,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "4CB0A5D7D162ADF2E5627878ADCCEE68E916E699A25625A5B10178622C874338",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "44F3DB0EC040E9440E5937BE129711944437ED9FDCF0B4819ED717305ABCA765",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "3FAE7788526C310075F53A6764A3E2726A426CE9A0CE12FF8EA1D5D70A1305F9",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Indonesian\\zsmerrstrings.dll",
+          "length": 210928,
+          "last_write_time": "2016-01-06 20:13:06",
+          "sha256": "3A6B0884214CEA3B449CD2CBD96A45103461FC4B720A18A4919EFD072AE1B82E",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\HPCP1020.chm",
+          "length": 16729,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "BE0F5508CB7EB19E5F95D77B37523EC48CE8291AB9FD3D06FE0B74456E5C226F",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\HPCP1020SD.SDD",
+          "length": 3878,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "DDE8E9D04102C92483FD529DC26AC46B8C14E48F3914EA6EEB6E2DBFFD96B6AC",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\HPCP1020SU.ent",
+          "length": 32580,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "8AE1F64DB0F1358649BDD1536A69293E0ECA33A5B8476199EFE2153028D1EBA3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\HPSSOSS.HTM",
+          "length": 3781,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "EFB7BC4F5468FE82D7BDCEBD3EDC1B2CEEFEC400D4DD0D162940C657944C51E1",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "2A98F2E0F7942FA3B1F87EB30DBC719F9669B5AC5E06151DBF8F2EC2D1AA6689",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "E61169DD93E1D139AAFC453BD79E7183875A97ACEC5514B974E6B1D514CD3FA7",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Italiano\\zsmerrstrings.dll",
+          "length": 213488,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "FA34648CF47C1FCDD547414C28B73A6D8F30D05AF72E11E335F76D872C363A68",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\HPCP1020.chm",
+          "length": 16061,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "EC0B136F893B65EE3BCA2149652DEDEF17D0A706D0A4FE6615C69680D3F95931",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\HPCP1020SD.SDD",
+          "length": 3464,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "A52AD4AA100576E711DF7B387BEA92DFA990FBAB2985EF1384D3EF9A20DAC1D2",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\HPCP1020SU.ent",
+          "length": 26230,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "AFB2CAE240BE69F4B3D5BF1653C112A5DACBBDDF1324DDCB7AE0CEC182FFD40C",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\HPSSOSS.HTM",
+          "length": 3771,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "956DD269E9788C9EC7948C5DC957EBD291F641A1294398EBC43CD0163D848767",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "DC689F50B895AAED26EE9ECCB772C3888BFBE7B97A07CFBAFE0B6F19119F6C1E",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\zsmdlgstrings.dll",
+          "length": 191984,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "EB1D76E57708DA40B80438ED3C14EF8FD4FC8807F2238DB0B92B2D5A15FBE38F",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Korean\\zsmerrstrings.dll",
+          "length": 200176,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "D1FCFB0DFAF4866F30E7E1DAFA50CB46D5FDBDD024A639E075EA1DC6C0D07B45",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\HPCP1020.chm",
+          "length": 17101,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "1E75E604F9A0D68BB128D782297BD59FC9D1A9D2B8020E4AC9FBC797CCFDB760",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\HPCP1020SD.SDD",
+          "length": 3858,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "447C218B93460A6D6AFA603CFE5F2BC075D6FEBC3D49B932B9BCCA52A1878CBC",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\HPCP1020SU.ent",
+          "length": 32108,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "2AD8771D2BFFAEFB132D06897CA34A85D6487521A33443F450A839EB97D20AA8",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\HPSSOSS.HTM",
+          "length": 3801,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "4FB59CB4DFB830AE87645677B0E32F668CAA8B0BA6A118C58DD1AE32997698C6",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "5D3E3C80C182484DB4FBCF162B00193F33AC4BB747FD52A8B9B8023BC2C61B95",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "2BE5211FFD3776681B77BDD466B8DA8DEE0205606AFF5404BEBEDDC8574F2E44",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Magyar\\zsmerrstrings.dll",
+          "length": 213488,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "EB956FC2D565F3F949931925C71BCD9352581EEBC5175119A5939AFC43D73686",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\HPCP1020.chm",
+          "length": 16915,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "EA2A97B0E83CDAD89B0F0C9D8C7A996D0985A93DA24FBA75B44A8FF0725823DD",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\HPCP1020SD.SDD",
+          "length": 3622,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "A433A4D52435450927F8057007C68E612A41DAFA56E9FDB90D1B27D8DB5C2E42",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\HPCP1020SU.ent",
+          "length": 31944,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "A1FEB19B368C71A9FDE1616A49583772CCE7E3B50781BC3C75431ECA12CD054B",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\HPSSOSS.HTM",
+          "length": 3768,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "641D7C218911A4AB6613532A9F4C376B6001D98EFF7F55FFE4EBA09CBDBF698B",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "008E101E49F1767577E8EC5CFEC423E6EF8F946D331B7FA14D2FB909383A089D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "AC419E0B5E080234F471D52FE9409F64E8596A1692CD44DE9BF9B50589D09EC3",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Nederlands\\zsmerrstrings.dll",
+          "length": 213488,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "9CBA7139BE000C8260EBE91EEFB0CBC18E6B02D6B149D71BEFD4A123E1778B88",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\HPCP1020.chm",
+          "length": 16269,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "F9AD54A6FEBDB02B0461F353C4029F4E42526739DB66D122E81DC1ED44F9B406",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\HPCP1020SD.SDD",
+          "length": 3524,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "A0A8D90FF617BB82FBE401AA8B4CDC717E486F813587EFD32F3D1AB620190547",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\HPCP1020SU.ent",
+          "length": 31080,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "EE190517678E2879E31E5782BC9968D82C119ABFEACEB0C6EC9E5657FA267247",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\HPSSOSS.HTM",
+          "length": 3714,
+          "last_write_time": "2015-12-21 21:27:28",
+          "sha256": "AAFF2981C79D960A5A328A038195B936CEB0BA97996D47FE576F29D16C76A082",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "F00D3B72F9A994FCC09C7EC18DA74028D8340F1895DBC90F4DAD2E3455C099A7",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "8E6EE346F0C900C91DC25F35294F3B975C6161762DDC0497B796A85B5147D46E",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Norsk\\zsmerrstrings.dll",
+          "length": 211440,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "2C6B33CF84B03DC2BADE84EC302E82EDB5F8B71C9E4B166D2D5AC4FF6A317DAC",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\HPCP1020.chm",
+          "length": 17021,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "7D981DD5BF1C1EBC30471278A1776159E401671052A4A9616422EA8B48A0BEDF",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\HPCP1020SD.SDD",
+          "length": 3567,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "C63215E1ABE5863942F97410DFA59CC8D675A764EE71F65424D30B786BBBCD00",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\HPCP1020SU.ent",
+          "length": 31778,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "85CDAB90F795B4DB089C56F0C405D4EC0876C987B40FA0DAC4266B27495B4856",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\HPSSOSS.HTM",
+          "length": 3846,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "D4BEAEB7A16E43C89E5D3F0A7E67EB1CA88C201D50C0CEAB87537CC682620696",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "3B1047F52FC376DA1C0910D9AAE22C80D1EF090E081482ADB8CD8BC598909D25",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "6B2A57C370BA9A6C2D6759E62ECA8916C93020DCD6B65C1056FE423139DCC3AC",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Polski\\zsmerrstrings.dll",
+          "length": 211440,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "54BC330F5597316A918F92D7331B5F7833358059215A2F73BD0B7D5838362BB7",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\HPCP1020.chm",
+          "length": 16637,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "05DAA0FD06680551E0A94B9B3E7B1EAC999302BC00A902E6E7E8C5D7183D22F8",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\HPCP1020SD.SDD",
+          "length": 3710,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "B7E5FDC4BB27D4696653E2E81B2EFC1D69104F779B69CBB47778DAF018D30832",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\HPCP1020SU.ent",
+          "length": 32174,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "66F2D8E700E22F90CA42FC7074FF2C0EEB9E44700D4D949415C366B9CADC35A1",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\HPSSOSS.HTM",
+          "length": 3762,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "9937D8A810CD1ED4BA581BE87C4A9E15A1AB4CA3F46ECABFCF4226C8B0DC233E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "D4ED7942B3A55804A41870905CF659A6F820CFD7F28B041283B9BF0ABE44A783",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "B38D8B39F4DF8260BD1BAE641C96921BDE3078D90C83D732DBA1BB6F739D3100",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Portugues\\zsmerrstrings.dll",
+          "length": 211952,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "695B23347DD28DA0AD5D8B8186742CB3C6CF44FF7DE3A5AE8A5DD1CD95FEBF31",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\HPCP1020.chm",
+          "length": 16695,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "6D73C46DC120B28EAF3307D95D23F017A5BFE0DA911D274735C4C1EF226C250E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\HPCP1020SD.SDD",
+          "length": 3517,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "E65757560EEDF6975E9278271E43D79139331A18D90DB1DD14293D560D5CB18D",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\HPCP1020SU.ent",
+          "length": 31764,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "09C8893BA9A56AB5FB5129149E96AE0D9BDD3FF4CB65E53538DFC461A936459F",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\HPSSOSS.HTM",
+          "length": 3891,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "75C669B9BED7BDCB4048394E9BBF88697BC57F872F7AC8E0D5C7D586FE4FCB5D",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "E7F9CECF1B4939ABD8DF43D3304F75CE1C6C0F7F79413C5E3D58B66A77D2CC2E",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "A618380D32F82C21FC1425C9184A02A9A70FB59DEC757E36E647D031C9BB74D6",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Romanian\\zsmerrstrings.dll",
+          "length": 211952,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "973BF84511F15ACDC6587E7CFB0691A20FED671D6EC91CC5552E83AB6826845E",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\HPCP1020.chm",
+          "length": 17055,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "31B6CB6D42DEF47A3F0D98C51A6A3C85F368E356A201A9A1CF7C7D51509B6F3D",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\HPCP1020SD.SDD",
+          "length": 4029,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "93F6D9377A009FCA6322D04A33A3D9DAC154EFC23C6CC1ABDBF7ABE0998E2267",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\HPCP1020SU.ent",
+          "length": 32878,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "3AD7F840DE994BF2FBC92C4FEA3466391BB8ACCAF8DC55BF6B97F99AFEA51800",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\HPSSOSS.HTM",
+          "length": 4393,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "E59F8B974C2D7D7546331D51B1D27A689F6141D61A6AD52D6EB3C0AD570DE111",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "79304A76FF0942CE2199E2E7D8C294AA191977077B64B4C36B74A799925665E6",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\zsmdlgstrings.dll",
+          "length": 196080,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "7A3AC576AF6AECF04B8157F05305AA5FA0170F99526D6B0F21EFD72ACA7C8A1D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Russian\\zsmerrstrings.dll",
+          "length": 213488,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "9605C1F5193A4E9C2ECF97A666AC28F06B5A1EE83F9B88C9C78881FD5DE7838D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\HPCP1020.chm",
+          "length": 15791,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "F0CA6EB1BA3505A3565063D69A44D3FD391EE92700921E705AD1C9D726E87D13",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\HPCP1020SD.SDD",
+          "length": 3352,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "24A6D370A7B2A2C4E016B8CA5C8D4EF841BD35DE373A48DAF8D6340BF96AC28A",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\HPCP1020SU.ent",
+          "length": 25130,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "E7F3E37A10AAE9F9FA523728244AC11681BDBF88D80B7DC883E094D97B7FD1AA",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\HPSSOSS.HTM",
+          "length": 3573,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "B9F54702F4E91B0C26C735B94FF9423D2D148D6EB79E6E12A083A16B00048D76",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "F8FB7A63DD0E4BD32A22BB56B1437B9FACA06E4A81584144709D6F420292F804",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\zsmdlgstrings.dll",
+          "length": 191472,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "D7DCCBA4D67F8AC09F07A58A8A68A483E650FF475E55D2145CF98028EA51A427",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Simplified_Chinese\\zsmerrstrings.dll",
+          "length": 196592,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "38BA5832933E1F898E6C620B6DA7436096A214BEA1C15487EE16D3EF7A5D96FA",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\HPCP1020.chm",
+          "length": 17323,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "EC8F39129329F1684421358F581F4260E0C0660691E25863B22FDE1418D06ED3",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\HPCP1020SD.SDD",
+          "length": 3949,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "2D5F7C6F1130F3F099A336C1E24F5F414FB6BCAC28634FE23F2078DA4A186C40",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\HPCP1020SU.ent",
+          "length": 32150,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "1B1296ABE665B40A6881553197955FD3D05769F7B4387C3CDE26B0311F74D052",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\HPSSOSS.HTM",
+          "length": 3854,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "7D33A3550CF068A1143B3F4A6D9ED6D3CF42A1C9BFAACA44F11BD0806F186895",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "276436C52817B9DABAAD446695C8FAB69756BC077DD3A99DEB189122626ACF19",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "72D5FAF3B9C975BF5B0B1FD39BEFDCF4A32033DC96C226D4D002EC83A84CD5DB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovak\\zsmerrstrings.dll",
+          "length": 212464,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "4FEAEA4EB5B52FF42268040537054E703F6ECD1B3FBED4C5AF64D634B0DAC832",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\HPCP1020.chm",
+          "length": 16547,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "E4AA9130FAA517459A27983AE124499031CC8374BAEB9B5F199FB77C6508B0D9",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\HPCP1020SD.SDD",
+          "length": 3690,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "2816D0E43B60E3FCE67526A50BF8DC5500A87B118C88BD23D738B51B9E5B4818",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\HPCP1020SU.ent",
+          "length": 31830,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "14A0E270F648258BF43CCB6F86CA3BCBB192A8338BB913C56E9512C97450C956",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\HPSSOSS.HTM",
+          "length": 3726,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "646972284F1359F246FCE1B57D5A1704CACF93D87C83761D97B7965E2C1A5164",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\straystrings.dll",
+          "length": 187880,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "C7E80540844B674634E9139914B0CCD6E83456F7B800A4BA0737BA223A7113BD",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\zsmdlgstrings.dll",
+          "length": 196080,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "994230C651730D348D9A894BAB4E049B38997315FE2FD0D0EDC0A10C503DF05D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Slovenian\\zsmerrstrings.dll",
+          "length": 212976,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "FEC85653E32803340E687F3AAEC585EAB3212ED1905C6FE0AAC37D49B0C527AB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\HPCP1020.chm",
+          "length": 16743,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "9D4787B313D24A1632FAFCAE4D264B809B6DA421E9627D003F91715DA6990BF4",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\HPCP1020SD.SDD",
+          "length": 3710,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "9C89A87A85416C4DA451B589B15BD4E513B918EB474DD722CCCDF892B64C678E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\HPCP1020SU.ent",
+          "length": 31410,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "5915348E884B4F708CBDE71D0626D42D985FDB19C199EF2B16C980F64EDCF39A",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\HPSSOSS.HTM",
+          "length": 3724,
+          "last_write_time": "2015-12-21 21:27:30",
+          "sha256": "376E978E74075DF154F2F95B27120F9E64B35583113050E70A3839F1DC6D7416",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "06811436186D26300C4EB67F8F7FBC9EB4D5AACADDD529AB65104DAEE938F14B",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "86970AE68EE212B4930B7415A5FB3A9521BB8873BA20EB49C3960BC8DC36DAF5",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Suomi\\zsmerrstrings.dll",
+          "length": 209904,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "9FCB09BAE3E8884156252C2D81A13C98BEB344F62D3AA13CA5B138F149E54BDF",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\HPCP1020.chm",
+          "length": 16617,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "387489F12A1D4402D114C90C42180A634AD319BF0D944AEBC6201192CE1122C5",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\HPCP1020SD.SDD",
+          "length": 3610,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "8B336176E0120E64C2E13E4966D9DBD21E62707F816CDBE4AF05B234BEFF3C92",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\HPCP1020SU.ent",
+          "length": 31402,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "0D062000465199DFB905EEA5CA27D20E53E54D3D366DAF0C9CC80256DB6FA76E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\HPSSOSS.HTM",
+          "length": 3714,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "4A245BFA81F77C84A383AF602603A38A5035AC969A0F7190A923E1C55F6E824D",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "8F5CA8DCB347664630B4944527A34C39A5F34CA35423F63425135AEFE159CA13",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\zsmdlgstrings.dll",
+          "length": 195568,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "C154E1A10AA63326AA82BA4498E541C5263B0757470E1D73AC016B75DB6208BD",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Svenska\\zsmerrstrings.dll",
+          "length": 211952,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "F9BAC27E5008284A7D8119F5D9297FC9D82478C4F006102E78A0AA38D3D5F1E5",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\HPCP1020.chm",
+          "length": 16271,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "4FF6ECED44E1D602DB8EB6500B70ED4BD06155B7BBCE2A82E2E83FB17CABE84F",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\HPCP1020SD.SDD",
+          "length": 3550,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "19BA1CD8E88A966E1749FF7B1050044C216738708BC804C304944657DA2A78CA",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\HPCP1020SU.ent",
+          "length": 29994,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "AA945946C3358AB9CB8B4C7C1C64DF116E80CFAE1323DC7624DFACCBBB869A04",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\HPSSOSS.HTM",
+          "length": 4952,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "42B50B57DF417E4E7AF8385A92109EE2ED669FC1B3670F13DDF81AB46978BB5F",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "C673BD1CC320A636DA6C8A41FBBD1722148F19A480EE044A57C70AB01DB60E85",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "0F9152D893BD842741D3D2729776ED32F80866E02925159007D63409FAD67BAB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Thai\\zsmerrstrings.dll",
+          "length": 209392,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "0FBB8CDF5CA2CE7EEF7EAC131C909BBBC3DAAA62DCE8BA7673EC5CD08C075343",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\HPCP1020.chm",
+          "length": 15807,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "3ECBC88DF5E44268B2361AEDB851573F9F6401334D02C9C8B1DCE02C347F5F47",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\HPCP1020SD.SDD",
+          "length": 3377,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "D4D88F27DDC4F0A238CC40DC5DADE97EE632BA81404F426C0FDE5ECC5303B3D0",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\HPCP1020SU.ent",
+          "length": 24870,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "CFAC6876968380097DA2F08E1EC90BB2D03C1AF094A7C1083359695DCABDFF4B",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\HPSSOSS.HTM",
+          "length": 3604,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "67892223BBF9A88AEBD131841CEE7157970C714079F57127A345A790A75CBEDC",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "18911BFA55368F80EB2E44E19208B2943A2D107A252AD9F3B759E1083DA0EA14",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\zsmdlgstrings.dll",
+          "length": 191472,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "1E76BC2CE08367B74A48C964821DCDF5DA537B389DB0ECA0CD0166253B0E9783",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Traditional_Chinese\\zsmerrstrings.dll",
+          "length": 197104,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "3EBCC2B91A6DF86BFA1A52F5F635F6B299F1AD36E92A9A82FEFF05536CAC7B37",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\HPCP1020.chm",
+          "length": 16767,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "6C036ABBD20C11270C96975A944F387F55E1FD176EA8FAD16BE80686F43128C1",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\HPCP1020SD.SDD",
+          "length": 3564,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "D39ED0D6A25B879FE9F67D7FC134303DE78BE40EFE3F5FC3E69880518DEAE334",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\HPCP1020SU.ent",
+          "length": 30898,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "32BC0E95F5CDD0BF61532816B3DD6D970BDB97AF9FF294B29C3D78F11105A27F",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\HPSSOSS.HTM",
+          "length": 3745,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "0597F9ACB9CB4D72367AF19AE7C2FC4B75E531B830F26C368352A1D7B1753D44",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "D1E69C98D3D7D7C0255C35DB3952BD063B02FEE33B6A9CBE7343971D60544B41",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\zsmdlgstrings.dll",
+          "length": 195056,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "8FF35BAFC806B4DC3143B1DF5108DAB97695A06201D0144465FDA288DA172D3F",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Turkce\\zsmerrstrings.dll",
+          "length": 210928,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "022F4EAF1E45CCA6B1C94B28DDD8C22E61ECCCC5B3286501FAB469BE2099D838",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\HPCP1020.chm",
+          "length": 17055,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "F18E44AEA6CF81FBBDFE21A2C28DDA982AAF649D6A264185695FA3C37AE4D2F1",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\HPCP1020SD.SDD",
+          "length": 4029,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "93F6D9377A009FCA6322D04A33A3D9DAC154EFC23C6CC1ABDBF7ABE0998E2267",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\HPCP1020SU.ent",
+          "length": 32878,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "3AD7F840DE994BF2FBC92C4FEA3466391BB8ACCAF8DC55BF6B97F99AFEA51800",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\HPSSOSS.HTM",
+          "length": 4436,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "89AEA7861BEB50ABA86C81F751B20D2892F74092F6F3B492C80E3034458B2088",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\straystrings.dll",
+          "length": 187888,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "CF82ACEB7B27B294C4E50264D2AAEDECED2CE6A418530C61CF524922B7878F0D",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\zsmdlgstrings.dll",
+          "length": 196080,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "23F8BC9DA934C1D85ED1B7B60620038FCA39BA0934A82E448BBBABA14822A4B8",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\Ukrainian\\zsmerrstrings.dll",
+          "length": 213488,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "DA870AC44135042F1363AC6DFC020CF50FBA6FC14D2BF8C6A1F36360AD2ACBBE",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\HPCP1020SM.EXE",
+          "length": 3190256,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "80A5D62AE696FE0862D53F6104FF97302F192081A5245246EAEDF5FEBD174675",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\HPCP1020STRAY.EXE",
+          "length": 3353072,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "16DF03E2DCE0B35A75009F4CBB4F0A4BA895C9A61191D96DE7AD71EB31C19C81",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\HPCP1020_ErrorLangMap.xml",
+          "length": 13133,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "118460DF2B59989374779CC6456D8CEDF0527CAF13AABDD682340A7E652AB13E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\HPCP1020_SMLangMap.xml",
+          "length": 13133,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "1FA3B69E03ADA553D75CAB055C56C57E18C1F69FD774801478BFA11B5E81ADD5",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\HPCP1020_STRAYLangMap.xml",
+          "length": 13094,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "2BB77D99B6587B1376830E316E706A07C363D471FE00FFF26CB8C80C9CAB3504",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\hppcompiocomm.dll",
+          "length": 234992,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "928BE8E5C0C548A2E993A05622758B7D79CFDFA680D0D80A957DC2014374CF98",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\iplang.cab",
+          "length": 90699,
+          "last_write_time": "2015-12-21 21:27:32",
+          "sha256": "17CB02364184E00D44DDA412FDA7D6497E63E267E3004A705CAB188064AC1F92",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\langmap.xml",
+          "length": 9272,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "F1044D8E42E75485284B945C0327B4E578417724A5E3BC89B320D8676DBC871D",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\langmap.xsd",
+          "length": 1320,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "214A7237EBDE0D90731AE8CF5E3FCD11D6C04B24BB8AAA743D6A2D278FD14055",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\mrvlhtmlprint.dll",
+          "length": 419824,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "BB93F955AF734F83E76F2BDCD2BF2C0AA778E68DD7B26AF7D06EDAA79452B41A",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\mrvprintinternal.dll",
+          "length": 235504,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "8B5F7CD06E3FB974F3AEFF02FA78F87A6EEE57D11F13AAF904725A1FD22E3EEF",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\mrvprintInternalapp.exe",
+          "length": 326632,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "7D3EF22049B1EEF0E773D275E6DF3561F03D7181774730095033280E955ACAEA",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\multiflexio-plugins.xml",
+          "length": 9013,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "F6C6A12A22B559BF11DACA270E175B9C573DEAAFD68C82181411E66F46D7016E",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\multiflexio-plugins.xsd",
+          "length": 2859,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "75229B193F37F97AF91450B813E510C2179507DE039717CDAFD5152F8B24582D",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\multiflexio.dll",
+          "length": 374768,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "B79235BAEEAC20347CD383FB06753620CAD0A972DD698AE528B4C77A7673FDBB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\mvfilexlate.dll",
+          "length": 346096,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "03E4BFA0B8170803F849F368A955A46231D8B8DBC05EBD839D7950CCE0460EBB",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\mvfilexlateConfig.xml",
+          "length": 6317,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "45656FAC207ED94B5FAA0A3C3D30519A72C9A8ED7FB471820D2376B1607855CA",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\netcomm.dll",
+          "length": 240624,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "9D31439670BD8797F180DC434DF3AED8D407B93DD420B22AF7FDEF682DC0C4C4",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\printInternalConfig.xml",
+          "length": 740,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "9B20F02DA38B537EF9A6FB9B198FC3CBF8AA8B7ECB6CE0AC7B346E0FA2407B27",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\printInternalConfig.xsd",
+          "length": 1151,
+          "last_write_time": "2015-12-21 21:27:34",
+          "sha256": "4421A4E3ECE39118D9E0660FF524B20D483C9CED541B64456BB6953E3A4D93FA",
+          "signature": null
+        },
+        {
+          "relative_path": "drivers\\hp_cp1025_cp1020\\driverstore_cp1020_2015\\drivers\\printer\\xtra.x64\\usbcomm.dll",
+          "length": 293360,
+          "last_write_time": "2016-01-06 20:13:08",
+          "sha256": "7F2185EF6841C5B2FBF177F06BFDAE7E26566E1CD66DB9570B7570D075AC7627",
+          "signature": {
+            "status": "Valid",
+            "signer": "CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+name: Windows 编译与实机检查
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: 编译
+        run: dotnet build src/Reusual.csproj -c Release -nologo -warnaserror
+      - name: 逻辑测试
+        run: dotnet run --project tests/LogicTests -c Release
+      - name: 打开每个页面并截图
+        if: success()
+        shell: pwsh
+        run: ./tests/windows/screens.ps1 -Out shots
+      - name: 命令行、修复与撤销
+        if: success() || failure()
+        shell: pwsh
+        run: ./tests/windows/integration.ps1 -Out shots
+      - name: 后台守护与全局快捷键
+        if: success() || failure()
+        shell: pwsh
+        run: ./tests/windows/guard.ps1 -Out shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Reusual
+          path: |
+            src/bin/Release/net48/Reusual.exe
+            src/bin/Release/net48/Reusual.exe.config

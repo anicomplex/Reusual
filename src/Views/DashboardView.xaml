@@ -1,0 +1,207 @@
+<UserControl x:Class="Reusual.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:c="clr-namespace:Reusual.Controls">
+    <UserControl.Resources>
+        <!-- 统计卡片模板 -->
+        <Style x:Key="StatCard" TargetType="Border" BasedOn="{StaticResource Card}">
+            <Setter Property="Padding" Value="18,16"/>
+            <Setter Property="Margin" Value="0,0,14,0"/>
+        </Style>
+    </UserControl.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+        <StackPanel Margin="30,6,30,28">
+
+            <!-- ================================================ 横幅 -->
+            <Border CornerRadius="20" Background="{DynamicResource AccentGradientBrush}" Effect="{StaticResource GlowShadow}">
+                <Grid SizeChanged="Hero_SizeChanged">
+                    <!-- 装饰光斑 -->
+                    <Canvas IsHitTestVisible="False" ClipToBounds="True">
+                        <Ellipse Width="340" Height="340" Canvas.Right="-80" Canvas.Top="-150" Fill="#1FFFFFFF"/>
+                        <Ellipse Width="220" Height="220" Canvas.Right="160" Canvas.Top="90" Fill="#12FFFFFF"/>
+                        <Ellipse Width="160" Height="160" Canvas.Left="-50" Canvas.Top="120" Fill="#10FFFFFF"/>
+                    </Canvas>
+                    <Grid Margin="30,26">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Grid Width="132" Height="132">
+                            <c:RingGauge Value="{Binding HealthValue}" Thickness="11" TrackBrush="#33FFFFFF" ArcBrush="White"/>
+                            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                                <TextBlock Text="{Binding HealthScoreText}" Foreground="White" FontSize="40" FontWeight="Bold" HorizontalAlignment="Center"
+                                           FontFamily="{StaticResource DisplayFont}"/>
+                                <TextBlock Text="健康度" Foreground="#D9FFFFFF" FontSize="12" HorizontalAlignment="Center" Margin="0,-4,0,0"/>
+                            </StackPanel>
+                        </Grid>
+                        <StackPanel Grid.Column="1" Margin="28,0,20,0" VerticalAlignment="Center">
+                            <TextBlock Text="{Binding HealthTitle}" Foreground="White" FontSize="25" FontWeight="SemiBold" FontFamily="{StaticResource DisplayFont}"/>
+                            <TextBlock Text="{Binding HealthText}" Foreground="#E6FFFFFF" FontSize="13.5" TextWrapping="Wrap" Margin="0,8,0,0" MaxWidth="560" HorizontalAlignment="Left"/>
+                            <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                                <Border Background="#26FFFFFF" CornerRadius="10" Padding="10,3" Margin="0,0,8,0">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="&#xE823;" FontFamily="{StaticResource IconFont}" Foreground="White" FontSize="12" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{Binding LastCheck}" Foreground="White" FontSize="12" Margin="6,0,0,0"/>
+                                    </StackPanel>
+                                </Border>
+                                <Border Background="#26FFFFFF" CornerRadius="10" Padding="10,3">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="&#xE7EF;" FontFamily="{StaticResource IconFont}" Foreground="White" FontSize="12" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{Binding PermissionText}" Foreground="White" FontSize="12" Margin="6,0,0,0"/>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                            <Button Content="全面体检" Tag="&#xE9D9;" Style="{StaticResource Btn.Hero}" MinWidth="168" Click="Check_Click"
+                                    IsEnabled="{Binding IsIdle}" ToolTip="F5"/>
+                            <Button Content="一键修复全部" Tag="&#xE90F;" Style="{StaticResource Btn.HeroGhost}" MinWidth="168" Margin="0,10,0,0" Click="FixAll_Click"
+                                    IsEnabled="{Binding IsIdle}" ToolTip="Ctrl+R"/>
+                        </StackPanel>
+                    </Grid>
+                </Grid>
+            </Border>
+
+            <!-- ================================================ 统计卡片 -->
+            <Grid Margin="0,20,-14,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" Style="{StaticResource StatCard}" Cursor="Hand" MouseLeftButtonUp="GoBluetooth">
+                    <StackPanel>
+                        <DockPanel>
+                            <Border Style="{StaticResource IconBadge}"><TextBlock Text="&#xE702;" Style="{StaticResource Text.Icon}" FontSize="18" Foreground="{DynamicResource AccentTextBrush}"/></Border>
+                            <Ellipse Style="{StaticResource Dot}" Tag="{Binding StatBtKind}" HorizontalAlignment="Right" VerticalAlignment="Top" Width="9" Height="9"/>
+                        </DockPanel>
+                        <TextBlock Text="蓝牙适配器" Style="{StaticResource Text.Caption}" Margin="0,14,0,0"/>
+                        <TextBlock Text="{Binding StatBtValue}" Style="{StaticResource Text.H1}" FontSize="19" Margin="0,2,0,0"/>
+                        <TextBlock Text="{Binding StatBtSub}" Style="{StaticResource Text.Secondary}" FontSize="12" Margin="0,2,0,0" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="1" Style="{StaticResource StatCard}" Cursor="Hand" MouseLeftButtonUp="GoBluetooth">
+                    <StackPanel>
+                        <DockPanel>
+                            <Border Style="{StaticResource IconBadge}"><TextBlock Text="&#xE912;" Style="{StaticResource Text.Icon}" FontSize="18" Foreground="{DynamicResource AccentTextBrush}"/></Border>
+                            <Ellipse Style="{StaticResource Dot}" Tag="{Binding StatSvcKind}" HorizontalAlignment="Right" VerticalAlignment="Top" Width="9" Height="9"/>
+                        </DockPanel>
+                        <TextBlock Text="蓝牙服务" Style="{StaticResource Text.Caption}" Margin="0,14,0,0"/>
+                        <TextBlock Text="{Binding StatSvcValue}" Style="{StaticResource Text.H1}" FontSize="19" Margin="0,2,0,0"/>
+                        <TextBlock Text="{Binding StatSvcSub}" Style="{StaticResource Text.Secondary}" FontSize="12" Margin="0,2,0,0" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="2" Style="{StaticResource StatCard}" Cursor="Hand" MouseLeftButtonUp="GoPrinters">
+                    <StackPanel>
+                        <DockPanel>
+                            <Border Style="{StaticResource IconBadge}"><TextBlock Text="&#xE749;" Style="{StaticResource Text.Icon}" FontSize="18" Foreground="{DynamicResource AccentTextBrush}"/></Border>
+                            <Ellipse Style="{StaticResource Dot}" Tag="{Binding StatPrKind}" HorizontalAlignment="Right" VerticalAlignment="Top" Width="9" Height="9"/>
+                        </DockPanel>
+                        <TextBlock Text="打印机" Style="{StaticResource Text.Caption}" Margin="0,14,0,0"/>
+                        <TextBlock Text="{Binding StatPrValue}" Style="{StaticResource Text.H1}" FontSize="19" Margin="0,2,0,0"/>
+                        <TextBlock Text="{Binding StatPrSub}" Style="{StaticResource Text.Secondary}" FontSize="12" Margin="0,2,0,0" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="3" Style="{StaticResource StatCard}" Cursor="Hand" MouseLeftButtonUp="GoPrinters">
+                    <StackPanel>
+                        <DockPanel>
+                            <Border Style="{StaticResource IconBadge}"><TextBlock Text="&#xE8FD;" Style="{StaticResource Text.Icon}" FontSize="18" Foreground="{DynamicResource AccentTextBrush}"/></Border>
+                            <Ellipse Style="{StaticResource Dot}" Tag="{Binding StatQueueKind}" HorizontalAlignment="Right" VerticalAlignment="Top" Width="9" Height="9"/>
+                        </DockPanel>
+                        <TextBlock Text="打印队列" Style="{StaticResource Text.Caption}" Margin="0,14,0,0"/>
+                        <TextBlock Text="{Binding StatQueueValue}" Style="{StaticResource Text.H1}" FontSize="19" Margin="0,2,0,0"/>
+                        <TextBlock Text="{Binding StatQueueSub}" Style="{StaticResource Text.Secondary}" FontSize="12" Margin="0,2,0,0" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- ================================================ 发现 + 系统信息 -->
+            <Grid Margin="0,20,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.55*"/>
+                    <ColumnDefinition Width="20"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Style="{StaticResource Card}" VerticalAlignment="Top">
+                    <StackPanel>
+                        <DockPanel Margin="0,0,0,10">
+                            <ContentControl DockPanel.Dock="Right" Style="{StaticResource Chip}" Tag="accent" Content="{Binding Findings.Count}" ContentStringFormat="{}{0} 项"/>
+                            <TextBlock Text="检测发现" Style="{StaticResource Text.H2}"/>
+                        </DockPanel>
+
+                        <!-- 空状态 -->
+                        <StackPanel Margin="0,26,0,26" HorizontalAlignment="Center"
+                                    Visibility="{Binding Findings.Count, Converter={StaticResource AnyToVis}, ConverterParameter=invert}">
+                            <Border Width="64" Height="64" CornerRadius="20" Background="{DynamicResource AccentSoftBrush}">
+                                <TextBlock Text="&#xE9D9;" Style="{StaticResource Text.Icon}" FontSize="28" Foreground="{DynamicResource AccentTextBrush}"/>
+                            </Border>
+                            <TextBlock Text="尚未体检" Style="{StaticResource Text.H3}" HorizontalAlignment="Center" Margin="0,14,0,0"/>
+                            <TextBlock Text="点击上方“全面体检”或按 F5 开始检查" Style="{StaticResource Text.Caption}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                        </StackPanel>
+
+                        <ItemsControl ItemsSource="{Binding Findings}" Focusable="False">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource Card.Inner}" Margin="0,0,0,8" Padding="14,12">
+                                        <DockPanel>
+                                            <Border DockPanel.Dock="Left" Style="{StaticResource KindBadge}" Tag="{Binding Kind}" VerticalAlignment="Top" Margin="0,0,14,0">
+                                                <TextBlock Style="{StaticResource KindIcon}" Tag="{Binding Kind}"/>
+                                            </Border>
+                                            <Button DockPanel.Dock="Right" Content="{Binding FixLabel}" Style="{StaticResource Btn.Small}" VerticalAlignment="Center"
+                                                    Margin="12,0,0,0" Click="Fix_Click" Visibility="{Binding HasFix, Converter={StaticResource BoolToVis}}"
+                                                    IsEnabled="{Binding DataContext.IsIdle, RelativeSource={RelativeSource AncestorType=UserControl}}"/>
+                                            <StackPanel>
+                                                <StackPanel Orientation="Horizontal">
+                                                    <ContentControl Style="{StaticResource Chip}" Content="{Binding Module}" Margin="0,0,8,0" FontSize="10.5"/>
+                                                    <TextBlock Text="{Binding Title}" Style="{StaticResource Text.H3}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+                                                </StackPanel>
+                                                <TextBlock Text="{Binding Detail}" Style="{StaticResource Text.Secondary}" FontSize="12.5" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                                            </StackPanel>
+                                        </DockPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+
+                <StackPanel Grid.Column="2">
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Text="系统信息" Style="{StaticResource Text.H2}" Margin="0,0,0,10"/>
+                            <ItemsControl ItemsSource="{Binding SystemItems}" Focusable="False">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="0,5">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="96"/>
+                                                <ColumnDefinition/>
+                                            </Grid.ColumnDefinitions>
+                                            <TextBlock Text="{Binding Key}" Style="{StaticResource Text.Caption}" FontSize="12.5"/>
+                                            <TextBlock Grid.Column="1" Text="{Binding Value}" Style="{StaticResource Text.Base}" FontSize="12.5" TextWrapping="Wrap"/>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                        <StackPanel>
+                            <TextBlock Text="快捷入口" Style="{StaticResource Text.H2}" Margin="0,0,0,12"/>
+                            <UniformGrid Columns="2">
+                                <Button Content="蓝牙设置" Tag="&#xE702;" Style="{StaticResource Btn.Secondary}" Margin="0,0,6,8" HorizontalContentAlignment="Left" Click="Quick_Click" CommandParameter="ms-settings:bluetooth"/>
+                                <Button Content="打印机设置" Tag="&#xE749;" Style="{StaticResource Btn.Secondary}" Margin="6,0,0,8" HorizontalContentAlignment="Left" Click="Quick_Click" CommandParameter="ms-settings:printers"/>
+                                <Button Content="设备管理器" Tag="&#xE772;" Style="{StaticResource Btn.Secondary}" Margin="0,0,6,8" HorizontalContentAlignment="Left" Click="Quick_Click" CommandParameter="devmgmt.msc"/>
+                                <Button Content="系统服务" Tag="&#xE912;" Style="{StaticResource Btn.Secondary}" Margin="6,0,0,8" HorizontalContentAlignment="Left" Click="Quick_Click" CommandParameter="services.msc"/>
+                                <Button Content="导出报告" Tag="&#xE8A5;" Style="{StaticResource Btn.Secondary}" Margin="0,0,6,0" HorizontalContentAlignment="Left" Click="Report_Click"/>
+                                <Button Content="项目目录" Tag="&#xE838;" Style="{StaticResource Btn.Secondary}" Margin="6,0,0,0" HorizontalContentAlignment="Left" Click="Folder_Click"/>
+                            </UniformGrid>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

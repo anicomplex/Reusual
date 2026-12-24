@@ -1,0 +1,95 @@
+<UserControl x:Class="Reusual.Views.ShareView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+        <Grid Margin="30,6,30,28">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel>
+                <!-- ================================================ 错误代码 -->
+                <Border Style="{StaticResource Card}">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE721;" Content="按错误代码查找"/>
+                        <TextBox x:Name="CodeBox" Style="{StaticResource Input}" Tag="输入或粘贴报错，例如 0x0000011b" TextChanged="Code_Changed"/>
+                        <WrapPanel x:Name="CodeChips" Margin="0,10,0,0"/>
+                        <Border x:Name="ErrorCard" Style="{StaticResource Card.Inner}" Margin="0,8,0,0" Padding="16,14" Visibility="Collapsed">
+                            <StackPanel>
+                                <DockPanel>
+                                    <ContentControl x:Name="ErrorCode" DockPanel.Dock="Right" Style="{StaticResource Chip}" Tag="error" VerticalAlignment="Top" Margin="10,1,0,0"/>
+                                    <TextBlock x:Name="ErrorTitle" Style="{StaticResource Text.H3}" TextWrapping="Wrap"/>
+                                </DockPanel>
+                                <TextBlock x:Name="ErrorCause" Style="{StaticResource Text.Secondary}" FontSize="12.5" TextWrapping="Wrap" LineHeight="20" Margin="0,6,0,0"/>
+                                <TextBlock Text="按这个顺序处理" Style="{StaticResource Text.Section}" Margin="0,12,0,4"/>
+                                <TextBlock x:Name="ErrorSteps" Style="{StaticResource Text.Base}" FontSize="12.5" TextWrapping="Wrap" LineHeight="21"/>
+                            </StackPanel>
+                        </Border>
+                        <TextBlock x:Name="ErrorUnknown" Style="{StaticResource Text.Caption}" TextWrapping="Wrap" Margin="0,8,0,0" Visibility="Collapsed"
+                                   Text="没有收录这个代码。可以先用下面的“连接检测”看看卡在哪一步。"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- ================================================ 连接检测 -->
+                <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE968;" Content="连接检测"/>
+                        <TextBlock Text="在要使用打印机的电脑上运行。只检查，不修改任何设置。" Style="{StaticResource Text.Caption}" TextWrapping="Wrap" Margin="0,-4,0,10"/>
+                        <TextBox x:Name="PathBox" Style="{StaticResource Input}" Tag="\\电脑名\打印机共享名（也可以只填电脑名或 IP）" KeyDown="Path_KeyDown"/>
+                        <WrapPanel Margin="0,12,0,0">
+                            <Button Content="检测连接" Tag="&#xE9D9;" Style="{StaticResource Btn.Primary}" Click="Check_Click" IsEnabled="{Binding IsIdle}" Margin="0,0,8,0"/>
+                            <Button Content="添加这台打印机" Tag="&#xE710;" Style="{StaticResource Btn.Secondary}" Click="Add_Click" IsEnabled="{Binding IsIdle}" Margin="0,0,8,0"/>
+                            <Button Content="凭据管理器" Tag="&#xE8D7;" Style="{StaticResource Btn.Ghost}" Click="Cred_Click"/>
+                        </WrapPanel>
+                        <ItemsControl x:Name="CheckResults" ItemTemplate="{StaticResource FindingTemplate}" Focusable="False" Margin="0,16,0,0"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <!-- ================================================ 修复项 -->
+            <StackPanel Grid.Column="2">
+                <Border Style="{StaticResource Card}">
+                    <StackPanel>
+                        <DockPanel>
+                            <Button DockPanel.Dock="Right" Style="{StaticResource Btn.Icon}" Tag="&#xE72C;" ToolTip="重新读取状态" VerticalAlignment="Top" Click="Refresh_Click"/>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE90F;" Content="修复项"/>
+                        </DockPanel>
+                        <TextBlock Text="主机：接着打印机、把它共享出来的电脑" Style="{StaticResource Text.Section}" Margin="0,2,0,2"/>
+                        <ItemsControl x:Name="HostItems" ItemTemplate="{DynamicResource ShareItem}" Focusable="False"/>
+                        <TextBlock Text="客户端：要使用别人共享打印机的电脑" Style="{StaticResource Text.Section}" Margin="0,18,0,2"/>
+                        <ItemsControl x:Name="ClientItems" ItemTemplate="{DynamicResource ShareItem}" Focusable="False"/>
+                        <TextBlock Style="{StaticResource Text.Caption}" TextWrapping="Wrap" LineHeight="18" Margin="0,16,0,0"
+                                   Text="先用“安全”的办法。标为“会降低安全性”的项目会关闭微软的一部分安全加固，仅在可信网络使用；每项都能在这里“恢复默认”，也会记入时间线。"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+    <UserControl.Resources>
+        <DataTemplate x:Key="ShareItem">
+            <Border x:Name="Root" Style="{StaticResource Card.Inner}" Padding="14,12" Margin="0,8,0,0" BorderThickness="1" BorderBrush="Transparent">
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="{Binding ActionText}" Style="{StaticResource Btn.Small}" VerticalAlignment="Center" Margin="12,0,0,0" Click="Item_Click"
+                            IsEnabled="{Binding CanAct}"/>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Title}" Style="{StaticResource Text.H3}" FontSize="13" TextWrapping="Wrap"/>
+                        <TextBlock Text="{Binding Detail}" Style="{StaticResource Text.Secondary}" FontSize="12" TextWrapping="Wrap" Margin="0,3,0,0"/>
+                        <WrapPanel Margin="0,8,0,0">
+                            <ContentControl Style="{StaticResource Chip}" Tag="{Binding StateKind}" Content="{Binding StateText}" FontSize="10.5" Margin="0,0,6,0"/>
+                            <ContentControl Style="{StaticResource Chip}" Tag="{Binding RiskKind}" Content="{Binding RiskText}" FontSize="10.5" Margin="0,0,6,0"/>
+                            <ContentControl x:Name="Rec" Style="{StaticResource Chip}" Tag="accent" Content="针对这个错误" FontSize="10.5" Visibility="Collapsed"/>
+                        </WrapPanel>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+            <DataTemplate.Triggers>
+                <DataTrigger Binding="{Binding Recommended}" Value="True">
+                    <Setter TargetName="Root" Property="BorderBrush" Value="{DynamicResource AccentBrush}"/>
+                    <Setter TargetName="Rec" Property="Visibility" Value="Visible"/>
+                </DataTrigger>
+            </DataTemplate.Triggers>
+        </DataTemplate>
+    </UserControl.Resources>
+</UserControl>

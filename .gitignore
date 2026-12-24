@@ -1,0 +1,14 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+# 程序运行时产生的文件
+/logs/
+/reports/
+/backups/
+
+# Intel / HP 的驱动文件不公开分发，只保留清单和说明
+/drivers/*
+!/drivers/manifest.json
+!/drivers/README.md

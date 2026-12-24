@@ -1,0 +1,258 @@
+<UserControl x:Class="Reusual.Views.BluetoothView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+        <StackPanel Margin="30,6,30,28">
+
+            <!-- ================================================ 操作栏 -->
+            <Border Style="{StaticResource Card}" Padding="16,12">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Right" Text="{Binding BtLastCheck}" Style="{StaticResource Text.Caption}" VerticalAlignment="Center"/>
+                    <WrapPanel>
+                        <Button Content="诊断蓝牙" Tag="&#xE9D9;" Style="{StaticResource Btn.Secondary}" Click="Diagnose_Click" IsEnabled="{Binding IsIdle}" ToolTip="F5" Margin="0,0,8,0"/>
+                        <Button Content="一键修复蓝牙" Tag="&#xE90F;" Style="{StaticResource Btn.Primary}" Click="Repair_Click" IsEnabled="{Binding IsIdle}" ToolTip="Ctrl+R" Margin="0,0,8,0"/>
+                        <Button Content="重启适配器" Tag="&#xE72C;" Style="{StaticResource Btn.Secondary}" Click="RestartAll_Click" IsEnabled="{Binding IsIdle}" Margin="0,0,8,0"/>
+                        <Button Content="启动服务" Tag="&#xE768;" Style="{StaticResource Btn.Secondary}" Click="StartServices_Click" IsEnabled="{Binding IsIdle}" Margin="0,0,8,0"/>
+                        <Button Content="扫描硬件" Tag="&#xE895;" Style="{StaticResource Btn.Secondary}" Click="Scan_Click" IsEnabled="{Binding IsIdle}" Margin="0,0,8,0"/>
+                        <Button Content="蓝牙设置" Tag="&#xE8A7;" Style="{StaticResource Btn.Ghost}" Click="Settings_Click"/>
+                    </WrapPanel>
+                </DockPanel>
+            </Border>
+
+            <Grid Margin="0,20,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="20"/>
+                    <ColumnDefinition Width="370"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- ================================================ 左列 -->
+                <StackPanel Grid.Column="0">
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <DockPanel>
+                                <ContentControl DockPanel.Dock="Right" Style="{StaticResource Chip}" Tag="accent" Content="{Binding BtRadios.Count}" ContentStringFormat="{}{0} 个" VerticalAlignment="Top"/>
+                                <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE702;" Content="物理蓝牙适配器"/>
+                            </DockPanel>
+
+                            <!-- 未诊断 / 未检测到 -->
+                            <Border Style="{StaticResource Card.Inner}" Padding="18" Visibility="{Binding BtRadios.Count, Converter={StaticResource AnyToVis}, ConverterParameter=invert}">
+                                <DockPanel>
+                                    <Border DockPanel.Dock="Left" Width="48" Height="48" CornerRadius="14" Background="{DynamicResource MutedSoftBrush}" Margin="0,0,16,0">
+                                        <TextBlock Text="&#xE702;" Style="{StaticResource Text.Icon}" FontSize="22" Foreground="{DynamicResource MutedBrush}"/>
+                                    </Border>
+                                    <StackPanel VerticalAlignment="Center">
+                                        <TextBlock Text="暂无适配器数据" Style="{StaticResource Text.H3}"/>
+                                        <TextBlock Text="点击“诊断蓝牙”读取适配器。若诊断后仍为空，可能被飞行模式/BIOS 关闭或驱动缺失，可尝试“扫描硬件”或安装离线驱动。"
+                                                   Style="{StaticResource Text.Secondary}" FontSize="12.5" TextWrapping="Wrap" Margin="0,3,0,0"/>
+                                    </StackPanel>
+                                </DockPanel>
+                            </Border>
+
+                            <ItemsControl ItemsSource="{Binding BtRadios}" Focusable="False">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border Style="{StaticResource Card.Inner}" Margin="0,0,0,10" Padding="18,16">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                    <ColumnDefinition Width="*"/>
+                                                </Grid.ColumnDefinitions>
+                                                <Border Width="52" Height="52" CornerRadius="16" Background="{DynamicResource AccentGradientBrush}" VerticalAlignment="Top">
+                                                    <TextBlock Text="&#xE702;" Style="{StaticResource Text.Icon}" FontSize="24" Foreground="White"/>
+                                                </Border>
+                                                <StackPanel Grid.Column="1" Margin="16,0,0,0">
+                                                    <DockPanel>
+                                                        <ContentControl DockPanel.Dock="Right" Style="{StaticResource Chip}" Tag="{Binding Kind}" Content="{Binding StatusText}"/>
+                                                        <TextBlock Text="{Binding Name}" Style="{StaticResource Text.H2}" TextTrimming="CharacterEllipsis"/>
+                                                    </DockPanel>
+                                                    <TextBlock Text="{Binding InstanceId}" Style="{StaticResource Text.Mono}" FontSize="11.5" TextTrimming="CharacterEllipsis" Margin="0,4,0,0" ToolTip="{Binding InstanceId}"/>
+                                                    <TextBlock Style="{StaticResource Text.Secondary}" FontSize="12.5" Margin="0,8,0,0" TextWrapping="Wrap">
+                                                        <Run Text="驱动  " Foreground="{DynamicResource TextMutedBrush}"/><Run Text="{Binding DriverSummary, Mode=OneWay}"/>
+                                                    </TextBlock>
+                                                    <TextBlock Style="{StaticResource Text.Secondary}" FontSize="12.5" Margin="0,3,0,0" TextWrapping="Wrap">
+                                                        <Run Text="状态  " Foreground="{DynamicResource TextMutedBrush}"/><Run Text="{Binding ProblemText, Mode=OneWay}"/>
+                                                    </TextBlock>
+                                                    <WrapPanel Margin="0,12,0,0">
+                                                        <Button Content="重启" Tag="&#xE72C;" Style="{StaticResource Btn.Small}" Margin="0,0,8,0" Click="RestartOne_Click"
+                                                                IsEnabled="{Binding DataContext.IsIdle, RelativeSource={RelativeSource AncestorType=UserControl}}"/>
+                                                        <Button Content="删除并重建" Tag="&#xE777;" Style="{StaticResource Btn.Small}" Margin="0,0,8,0" Click="RebuildOne_Click"
+                                                                IsEnabled="{Binding DataContext.IsIdle, RelativeSource={RelativeSource AncestorType=UserControl}}"/>
+                                                        <Button Content="复制实例 ID" Tag="&#xE8C8;" Style="{StaticResource Btn.Small}" Click="CopyId_Click"/>
+                                                    </WrapPanel>
+                                                </StackPanel>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 历史实例提示 -->
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0" Visibility="{Binding BtHasGhosts, Converter={StaticResource BoolToVis}}">
+                        <DockPanel>
+                            <Button DockPanel.Dock="Right" Content="清理历史实例" Tag="&#xE74D;" Style="{StaticResource Btn.Danger}" Click="Ghost_Click" IsEnabled="{Binding IsIdle}" VerticalAlignment="Center"/>
+                            <Border DockPanel.Dock="Left" Style="{StaticResource KindBadge}" Tag="info" Margin="0,0,14,0">
+                                <TextBlock Style="{StaticResource KindIcon}" Tag="info"/>
+                            </Border>
+                            <StackPanel VerticalAlignment="Center">
+                                <TextBlock Text="{Binding BtGhostText}" Style="{StaticResource Text.H3}"/>
+                                <TextBlock Text="更换网卡、重装驱动后遗留的离线实例，清理后可减少配对冲突；当前在线的设备不受影响。" Style="{StaticResource Text.Caption}" TextWrapping="Wrap" Margin="0,2,0,0"/>
+                            </StackPanel>
+                        </DockPanel>
+                    </Border>
+
+                    <!-- 电量 -->
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0" Visibility="{Binding Batteries.Count, Converter={StaticResource AnyToVis}}">
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE83F;" Content="设备电量"/>
+                            <ItemsControl ItemsSource="{Binding Batteries}" Focusable="False">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="0,7">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="150"/>
+                                                <ColumnDefinition Width="52"/>
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel>
+                                                <TextBlock Text="{Binding Name}" Style="{StaticResource Text.Base}" TextTrimming="CharacterEllipsis"/>
+                                                <TextBlock Text="{Binding StateText}" Style="{StaticResource Text.Caption}" FontSize="11.5"/>
+                                            </StackPanel>
+                                            <ProgressBar Grid.Column="1" Value="{Binding Percent, Mode=OneWay}" Maximum="100" VerticalAlignment="Center">
+                                                <ProgressBar.Style>
+                                                    <Style TargetType="ProgressBar" BasedOn="{StaticResource {x:Type ProgressBar}}">
+                                                        <Setter Property="Foreground" Value="{DynamicResource SuccessBrush}"/>
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding Kind}" Value="warn"><Setter Property="Foreground" Value="{DynamicResource WarnBrush}"/></DataTrigger>
+                                                            <DataTrigger Binding="{Binding Kind}" Value="error"><Setter Property="Foreground" Value="{DynamicResource ErrorBrush}"/></DataTrigger>
+                                                            <DataTrigger Binding="{Binding Kind}" Value="muted"><Setter Property="Foreground" Value="{DynamicResource MutedBrush}"/></DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </ProgressBar.Style>
+                                            </ProgressBar>
+                                            <TextBlock Grid.Column="2" Text="{Binding PercentText}" Style="{StaticResource Text.H3}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 设备列表 -->
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                        <StackPanel>
+                            <DockPanel>
+                                <ContentControl DockPanel.Dock="Right" Style="{StaticResource Chip}" Tag="accent" Content="{Binding BtDevices.Count}" ContentStringFormat="{}{0} 个" VerticalAlignment="Top"/>
+                                <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE772;" Content="蓝牙设备与枚举器"/>
+                            </DockPanel>
+                            <TextBlock Text="尚无数据，请先诊断。" Style="{StaticResource Text.Caption}" Margin="0,4,0,4"
+                                       Visibility="{Binding BtDevices.Count, Converter={StaticResource AnyToVis}, ConverterParameter=invert}"/>
+                            <ItemsControl ItemsSource="{Binding BtDevices}" Focusable="False">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border BorderBrush="{DynamicResource DividerBrush}" BorderThickness="0,0,0,1" Padding="2,9">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="20"/>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="140"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                </Grid.ColumnDefinitions>
+                                                <Ellipse Style="{StaticResource Dot}" Tag="{Binding Kind}"/>
+                                                <StackPanel Grid.Column="1">
+                                                    <TextBlock Text="{Binding Name}" Style="{StaticResource Text.Base}" TextTrimming="CharacterEllipsis"/>
+                                                    <TextBlock Text="{Binding InstanceId}" Style="{StaticResource Text.Mono}" FontSize="10.5" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource TextMutedBrush}"/>
+                                                </StackPanel>
+                                                <TextBlock Grid.Column="2" Text="{Binding Class}" Style="{StaticResource Text.Caption}" VerticalAlignment="Center" Margin="10,0"/>
+                                                <ContentControl Grid.Column="3" Style="{StaticResource Chip}" Tag="{Binding Kind}" Content="{Binding StatusText}" ToolTip="{Binding ProblemText}"/>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <!-- ================================================ 右列 -->
+                <StackPanel Grid.Column="2">
+                    <Border Style="{StaticResource Card}" Padding="14,16">
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE90F;" Content="修复方案" Margin="6,0,0,8"/>
+                            <CheckBox Style="{StaticResource Toggle.Switch}" IsChecked="{Binding BtOptions.StartServices}">
+                                <StackPanel><TextBlock Text="启动蓝牙相关服务" Style="{StaticResource Text.Base}"/><TextBlock Text="被禁用的服务会改为手动后启动" Style="{StaticResource Text.Caption}"/></StackPanel>
+                            </CheckBox>
+                            <CheckBox Style="{StaticResource Toggle.Switch}" IsChecked="{Binding BtOptions.RestartAdapters}">
+                                <StackPanel><TextBlock Text="重启物理适配器" Style="{StaticResource Text.Base}"/><TextBlock Text="pnputil /restart-device，失败时回退 WMI" Style="{StaticResource Text.Caption}"/></StackPanel>
+                            </CheckBox>
+                            <CheckBox Style="{StaticResource Toggle.Switch}" IsChecked="{Binding BtOptions.ApplyIntelDriver}">
+                                <StackPanel><TextBlock Text="重新应用 Intel 官方驱动" Style="{StaticResource Text.Base}"/><TextBlock Text="优先使用项目内离线 INF" Style="{StaticResource Text.Caption}"/></StackPanel>
+                            </CheckBox>
+                            <CheckBox Style="{StaticResource Toggle.Switch}" IsChecked="{Binding BtOptions.RebuildProblemAdapters}">
+                                <StackPanel><TextBlock Text="重建故障适配器实例" Style="{StaticResource Text.Base}"/><TextBlock Text="删除异常实例（含代码 10）并重新扫描" Style="{StaticResource Text.Caption}"/></StackPanel>
+                            </CheckBox>
+                            <CheckBox Style="{StaticResource Toggle.Switch}" IsChecked="{Binding BtOptions.AllowDownload}">
+                                <StackPanel><TextBlock Text="必要时下载官方驱动" Style="{StaticResource Text.Base}"/><TextBlock Text="仅在本机无 INF 时，校验 Intel 签名后运行" Style="{StaticResource Text.Caption}"/></StackPanel>
+                            </CheckBox>
+                            <CheckBox Style="{StaticResource Toggle.Switch}" IsChecked="{Binding BtOptions.CleanGhostDevices}">
+                                <StackPanel><TextBlock Text="清理历史蓝牙实例" Style="{StaticResource Text.Base}"/><TextBlock Text="删除未连接的旧实例（默认关闭）" Style="{StaticResource Text.Caption}"/></StackPanel>
+                            </CheckBox>
+                            <Button Content="开始一键修复" Tag="&#xE768;" Style="{StaticResource Btn.Primary}" Margin="6,12,6,0" MinHeight="40" Click="Repair_Click" IsEnabled="{Binding IsIdle}"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0" Visibility="{Binding BtSteps.Count, Converter={StaticResource AnyToVis}}">
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE9F5;" Content="修复进度"/>
+                            <ItemsControl ItemsSource="{Binding BtSteps}" ItemTemplate="{StaticResource StepTemplate}" Focusable="False"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE912;" Content="相关服务"/>
+                            <TextBlock Text="尚无数据，请先诊断。" Style="{StaticResource Text.Caption}"
+                                       Visibility="{Binding BtServices.Count, Converter={StaticResource AnyToVis}, ConverterParameter=invert}"/>
+                            <ItemsControl ItemsSource="{Binding BtServices}" Focusable="False">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="0,6">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="18"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            <Ellipse Style="{StaticResource Dot}" Tag="{Binding Kind}" VerticalAlignment="Top" Margin="0,6,0,0"/>
+                                            <StackPanel Grid.Column="1">
+                                                <TextBlock Text="{Binding DisplayName}" Style="{StaticResource Text.Base}" FontSize="12.5"/>
+                                                <TextBlock Style="{StaticResource Text.Mono}" FontSize="10.5" Foreground="{DynamicResource TextMutedBrush}">
+                                                    <Run Text="{Binding Name, Mode=OneWay}"/><Run Text=" · "/><Run Text="{Binding StartTypeText, Mode=OneWay}"/>
+                                                </TextBlock>
+                                            </StackPanel>
+                                            <ContentControl Grid.Column="2" Style="{StaticResource Chip}" Tag="{Binding Kind}" Content="{Binding StatusText}"/>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE7B8;" Content="驱动与工具"/>
+                            <Button Content="安装项目内 Intel 离线驱动" Tag="&#xE896;" Style="{StaticResource Btn.Secondary}" HorizontalContentAlignment="Left" Margin="0,0,0,8" Click="InstallInf_Click" IsEnabled="{Binding IsIdle}"/>
+                            <Button Content="运行 Intel 离线安装包" Tag="&#xE768;" Style="{StaticResource Btn.Secondary}" HorizontalContentAlignment="Left" Margin="0,0,0,8" Click="Installer_Click" IsEnabled="{Binding IsIdle}"/>
+                            <Button Content="下载 Intel 官方驱动安装包" Tag="&#xE896;" Style="{StaticResource Btn.Secondary}" HorizontalContentAlignment="Left" Margin="0,0,0,8" Click="Download_Click" IsEnabled="{Binding IsIdle}"/>
+                            <UniformGrid Columns="2">
+                                <Button Content="设备管理器" Tag="&#xE772;" Style="{StaticResource Btn.Ghost}" HorizontalContentAlignment="Left" Click="DevMgr_Click"/>
+                                <Button Content="Intel 官网" Tag="&#xE774;" Style="{StaticResource Btn.Ghost}" HorizontalContentAlignment="Left" Click="IntelPage_Click"/>
+                            </UniformGrid>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

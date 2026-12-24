@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 纯逻辑测试：链接主项目中不依赖 WPF/WMI 的源文件，可在任意平台运行（dotnet run）。 -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Core\Json.cs" Link="Core\Json.cs" />
+    <Compile Include="..\..\src\Core\Parsers.cs" Link="Core\Parsers.cs" />
+    <Compile Include="..\..\src\Core\Models.cs" Link="Core\Models.cs" />
+    <Compile Include="..\..\src\Core\ChangeRecord.cs" Link="Core\ChangeRecord.cs" />
+    <Compile Include="..\..\src\Core\PatternAnalyzer.cs" Link="Core\PatternAnalyzer.cs" />
+    <Compile Include="..\..\src\Core\GuardEngine.cs" Link="Core\GuardEngine.cs" />
+    <Compile Include="..\..\src\Core\PrintErrors.cs" Link="Core\PrintErrors.cs" />
+    <Compile Include="..\..\src\Core\CommandLine.cs" Link="Core\CommandLine.cs" />
+    <Compile Include="..\..\src\Core\PaletteMatcher.cs" Link="Core\PaletteMatcher.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,125 @@
+<UserControl x:Class="Reusual.Views.TimelineView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:c="clr-namespace:Reusual.Controls">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+        <StackPanel Margin="30,6,30,28">
+            <!-- ================================================ 时间图 -->
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <DockPanel Margin="0,0,0,8">
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Top">
+                            <Border Style="{StaticResource Seg.Host}">
+                                <StackPanel Orientation="Horizontal">
+                                    <RadioButton Style="{StaticResource Seg.Item}" Content="7 天" GroupName="TlDays" CommandParameter="7" Checked="Days_Checked"/>
+                                    <RadioButton x:Name="Days30" Style="{StaticResource Seg.Item}" Content="30 天" GroupName="TlDays" CommandParameter="30" Checked="Days_Checked"/>
+                                    <RadioButton Style="{StaticResource Seg.Item}" Content="90 天" GroupName="TlDays" CommandParameter="90" Checked="Days_Checked"/>
+                                </StackPanel>
+                            </Border>
+                            <Button Style="{StaticResource Btn.Icon}" Tag="&#xE72C;" ToolTip="重新读取" Margin="8,0,0,0" Click="Refresh_Click"/>
+                        </StackPanel>
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE81C;" Content="故障时间线" Margin="0,0,0,4"/>
+                            <TextBlock Text="合并本工具的记录与 Windows 系统日志，看故障是否总跟在睡眠唤醒、开机或系统更新之后。" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </DockPanel>
+                    <Grid Margin="0,12,0,0">
+                        <c:TimelineChart x:Name="Chart" FaultBrush="{DynamicResource ErrorBrush}" RepairBrush="{DynamicResource InfoBrush}" NeutralBrush="{DynamicResource MutedBrush}"
+                                         UpdateBrush="{DynamicResource WarnBrush}" GridBrush="{DynamicResource DividerBrush}" TextBrush="{DynamicResource TextSecondaryBrush}" SurfaceBrush="{DynamicResource CardBrush}"/>
+                        <c:Spinner Width="22" Height="22" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="{DynamicResource AccentBrush}"
+                                   Visibility="{Binding TimelineLoading, Converter={StaticResource BoolToVis}}"/>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <Grid Margin="0,20,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="20"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel>
+                    <!-- ================================================ 规律 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE9D2;" Content="发现的规律"/>
+                            <ItemsControl ItemsSource="{Binding Insights}" ItemTemplate="{StaticResource FindingTemplate}" Focusable="False"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- ================================================ 事件列表 -->
+                    <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                        <StackPanel>
+                            <DockPanel>
+                                <Button DockPanel.Dock="Right" Content="清空本工具的记录" Style="{StaticResource Btn.Ghost}" FontSize="12" VerticalAlignment="Top" Click="Clear_Click"/>
+                                <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE8FD;" Content="事件明细"/>
+                            </DockPanel>
+                            <TextBlock x:Name="NoEvents" Text="这段时间没有记录。" Style="{StaticResource Text.Caption}" Margin="0,0,0,6"/>
+                            <ItemsControl x:Name="EventList" Focusable="False">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="0,5">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="92"/>
+                                                <ColumnDefinition Width="58"/>
+                                                <ColumnDefinition/>
+                                            </Grid.ColumnDefinitions>
+                                            <TextBlock Text="{Binding TimeText}" Style="{StaticResource Text.Mono}" FontSize="12" VerticalAlignment="Top" Margin="0,2,0,0"/>
+                                            <ContentControl Grid.Column="1" Style="{StaticResource Chip}" Tag="{Binding Kind}" Content="{Binding TypeText}" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                                            <StackPanel Grid.Column="2">
+                                                <TextBlock Text="{Binding Title}" Style="{StaticResource Text.Base}" FontSize="12.5" TextWrapping="Wrap"/>
+                                                <TextBlock Text="{Binding Detail}" Style="{StaticResource Text.Caption}" TextWrapping="Wrap" Visibility="{Binding Detail, Converter={StaticResource AnyToVis}}"/>
+                                            </StackPanel>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                            <Button x:Name="MoreButton" Content="显示全部" Style="{StaticResource Btn.Ghost}" HorizontalAlignment="Left" FontSize="12" Margin="0,6,0,0" Click="More_Click"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <!-- ================================================ 后悔药 -->
+                <Border Grid.Column="2" Style="{StaticResource Card}" VerticalAlignment="Top">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE7A7;" Content="修改记录与撤销"/>
+                        <TextBlock Text="本工具改过的设置都记在这里，标为“可撤销”的可以单独恢复成原来的值。删除设备实例、安装驱动这类操作无法逐项撤销，只留下说明，需要时用系统还原点整体回退。"
+                                   Style="{StaticResource Text.Caption}" TextWrapping="Wrap" LineHeight="18" Margin="0,-4,0,12"/>
+                        <WrapPanel Margin="0,0,0,8">
+                            <Button Content="打开系统还原" Tag="&#xE777;" Style="{StaticResource Btn.Secondary}" Click="Rstrui_Click" Margin="0,0,8,0"/>
+                            <Button Content="备份目录" Tag="&#xE838;" Style="{StaticResource Btn.Ghost}" Click="Backups_Click"/>
+                        </WrapPanel>
+                        <StackPanel Margin="0,24" Visibility="{Binding Changes.Count, Converter={StaticResource AnyToVis}, ConverterParameter=invert}">
+                            <TextBlock Text="还没有修改过系统" Style="{StaticResource Text.H3}" HorizontalAlignment="Center"/>
+                            <TextBlock Text="执行修复后，每一项改动都会出现在这里" Style="{StaticResource Text.Caption}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                        </StackPanel>
+                        <ItemsControl ItemsSource="{Binding Changes}" Focusable="False">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource Card.Inner}" Padding="14,11" Margin="0,8,0,0">
+                                        <DockPanel>
+                                            <Button DockPanel.Dock="Right" Content="撤销" Style="{StaticResource Btn.Small}" VerticalAlignment="Center" Margin="12,0,0,0" Click="Undo_Click"
+                                                    Visibility="{Binding CanUndo, Converter={StaticResource BoolToVis}}"
+                                                    IsEnabled="{Binding DataContext.IsIdle, RelativeSource={RelativeSource AncestorType=UserControl}}"/>
+                                            <StackPanel>
+                                                <TextBlock Text="{Binding Title}" Style="{StaticResource Text.H3}" FontSize="13" TextWrapping="Wrap"/>
+                                                <TextBlock Text="{Binding DiffText}" Style="{StaticResource Text.Secondary}" FontSize="12" TextWrapping="Wrap" Margin="0,3,0,0"
+                                                           Visibility="{Binding DiffText, Converter={StaticResource AnyToVis}}"/>
+                                                <StackPanel Orientation="Horizontal" Margin="0,7,0,0">
+                                                    <ContentControl Style="{StaticResource Chip}" Tag="{Binding StateKind}" Content="{Binding StateText}" FontSize="10.5"/>
+                                                    <TextBlock Text="{Binding TimeText}" Style="{StaticResource Text.Caption}" FontSize="11.5" Margin="8,0,0,0" VerticalAlignment="Center"/>
+                                                    <TextBlock Text="{Binding Task}" Style="{StaticResource Text.Caption}" FontSize="11.5" Margin="8,0,0,0" VerticalAlignment="Center"/>
+                                                </StackPanel>
+                                            </StackPanel>
+                                        </DockPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

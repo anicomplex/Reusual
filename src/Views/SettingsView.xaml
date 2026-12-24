@@ -1,0 +1,208 @@
+<UserControl x:Class="Reusual.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+        <Grid Margin="30,6,30,28">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 左列 -->
+            <StackPanel>
+                <!-- 外观 -->
+                <Border Style="{StaticResource Card}">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE790;" Content="外观"/>
+                        <TextBlock Text="主题模式" Style="{StaticResource Text.Section}" Margin="0,4,0,10"/>
+                        <Border Style="{StaticResource Seg.Host}">
+                            <StackPanel Orientation="Horizontal">
+                                <RadioButton x:Name="ModeSystem" Style="{StaticResource Seg.Item}" Content="跟随系统" Tag="&#xE7F4;" GroupName="ThemeMode" CommandParameter="system" Checked="Mode_Checked"/>
+                                <RadioButton x:Name="ModeLight" Style="{StaticResource Seg.Item}" Content="浅色" Tag="&#xE706;" GroupName="ThemeMode" CommandParameter="light" Checked="Mode_Checked"/>
+                                <RadioButton x:Name="ModeDark" Style="{StaticResource Seg.Item}" Content="深色" Tag="&#xE708;" GroupName="ThemeMode" CommandParameter="dark" Checked="Mode_Checked"/>
+                            </StackPanel>
+                        </Border>
+
+                        <TextBlock Text="强调色" Style="{StaticResource Text.Section}" Margin="0,22,0,10"/>
+                        <WrapPanel x:Name="Swatches"/>
+                        <TextBlock x:Name="AccentName" Style="{StaticResource Text.Caption}" Margin="2,8,0,0"/>
+
+                        <!-- 预览 -->
+                        <Border Margin="0,20,0,0" CornerRadius="14" Background="{DynamicResource AccentGradientBrush}" Padding="20,16">
+                            <DockPanel>
+                                <Image DockPanel.Dock="Left" Source="/Reusual;component/Assets/logo.png" Width="44" Height="44" Margin="0,0,14,0" RenderOptions.BitmapScalingMode="HighQuality"/>
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock Text="归常 Reusual" Foreground="White" FontSize="16" FontWeight="SemiBold"/>
+                                    <TextBlock Text="主题与强调色会立即应用到所有页面" Foreground="#D8FFFFFF" FontSize="12" Margin="0,2,0,0"/>
+                                </StackPanel>
+                            </DockPanel>
+                        </Border>
+                    </StackPanel>
+                </Border>
+
+                <!-- 行为 -->
+                <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE713;" Content="行为"/>
+                        <CheckBox x:Name="AutoCheck" Style="{StaticResource Toggle.Switch}" Checked="Toggle_Changed" Unchecked="Toggle_Changed" Tag="AutoCheck">
+                            <StackPanel>
+                                <TextBlock Text="启动时自动全面体检" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="打开软件后立即检查蓝牙、打印机与服务状态（只读，不做修改）" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                        <CheckBox x:Name="AutoSaveLog" Style="{StaticResource Toggle.Switch}" Checked="Toggle_Changed" Unchecked="Toggle_Changed" Tag="AutoSaveLog">
+                            <StackPanel>
+                                <TextBlock Text="退出时自动保存日志" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="保存到程序目录下的 logs 文件夹，保留最近 30 份" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                        <CheckBox x:Name="OpenReport" Style="{StaticResource Toggle.Switch}" Checked="Toggle_Changed" Unchecked="Toggle_Changed" Tag="OpenReport">
+                            <StackPanel>
+                                <TextBlock Text="导出报告后自动打开" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="使用默认浏览器打开生成的 HTML 诊断报告" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                        <CheckBox x:Name="RestorePoint" Style="{StaticResource Toggle.Switch}" Checked="Toggle_Changed" Unchecked="Toggle_Changed" Tag="RestorePoint">
+                            <StackPanel>
+                                <TextBlock Text="一键修复前创建系统还原点" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="Windows 每 24 小时最多创建一个；系统保护未开启时会跳过并提示" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                        <Rectangle Height="1" Fill="{DynamicResource DividerBrush}" Margin="0,10"/>
+                        <WrapPanel>
+                            <Button Content="恢复修复选项默认值" Tag="&#xE777;" Style="{StaticResource Btn.Secondary}" Click="ResetOptions_Click" Margin="0,0,8,8"/>
+                            <Button Content="打开配置目录" Tag="&#xE838;" Style="{StaticResource Btn.Ghost}" Click="OpenSettingsDir_Click" Margin="0,0,8,8"/>
+                        </WrapPanel>
+                    </StackPanel>
+                </Border>
+
+                <!-- 后台守护 -->
+                <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE83D;" Content="后台守护"/>
+                        <CheckBox x:Name="Guard" Style="{StaticResource Toggle.Switch}" Checked="Guard_Changed" Unchecked="Guard_Changed">
+                            <StackPanel>
+                                <TextBlock Text="关闭窗口后留在托盘守护" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="蓝牙掉线、打印服务停止或任务卡住时，在右下角询问是否修复；只检查，不会自己动手改系统" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                        <CheckBox x:Name="AutoStart" Style="{StaticResource Toggle.Switch}" Checked="AutoStart_Changed" Unchecked="AutoStart_Changed" IsEnabled="{Binding IsChecked, ElementName=Guard}">
+                            <StackPanel>
+                                <TextBlock Text="开机时自动开始守护" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="登录后只在托盘运行，不弹出主窗口" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                        <CheckBox x:Name="BatteryAlert" Style="{StaticResource Toggle.Switch}" Checked="Toggle_Changed" Unchecked="Toggle_Changed" Tag="BatteryAlert" IsEnabled="{Binding IsChecked, ElementName=Guard}">
+                            <StackPanel>
+                                <TextBlock Text="蓝牙设备低电量提醒" Style="{StaticResource Text.Base}"/>
+                                <TextBlock Text="耳机、鼠标、键盘的电量降到 20% 时提醒一次；仅限会上报电量的设备" Style="{StaticResource Text.Caption}" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </CheckBox>
+                    </StackPanel>
+                </Border>
+
+                <!-- 快捷键（放在左列设置卡片下方） -->
+                <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE765;" Content="键盘快捷键"/>
+                        <TextBlock Text="没有鼠标时，用下面的按键也能完成全部操作。常用的几项也一直显示在左侧导航栏「设置」的下方。" Style="{StaticResource Text.Caption}" TextWrapping="Wrap" Margin="0,-4,0,10"/>
+                        <ItemsControl x:Name="ShortcutList" Focusable="False">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <DockPanel Margin="0,5">
+                                        <Border DockPanel.Dock="Left" Width="150">
+                                            <ContentControl HorizontalAlignment="Left" Style="{StaticResource Chip}" Tag="accent" Content="{Binding Keys}"/>
+                                        </Border>
+                                        <TextBlock Text="{Binding Description}" Style="{StaticResource Text.Secondary}" VerticalAlignment="Center" Margin="12,0,0,0" TextWrapping="Wrap"/>
+                                    </DockPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <!-- 右列 -->
+            <StackPanel Grid.Column="2">
+                <!-- 关于 -->
+                <Border Style="{StaticResource Card}" Padding="0">
+                    <StackPanel>
+                        <Grid Height="150">
+                            <Border CornerRadius="14,14,0,0" Background="{DynamicResource AccentGradientBrush}"/>
+                            <Border CornerRadius="14,14,0,0">
+                                <Border.Background>
+                                    <RadialGradientBrush Center="0.85,0.1" GradientOrigin="0.85,0.1" RadiusX="0.7" RadiusY="1.2">
+                                        <GradientStop Color="#40FFFFFF" Offset="0"/>
+                                        <GradientStop Color="#00FFFFFF" Offset="1"/>
+                                    </RadialGradientBrush>
+                                </Border.Background>
+                            </Border>
+                            <DockPanel Margin="26,0" VerticalAlignment="Center">
+                                <Border DockPanel.Dock="Left" Width="84" Height="84" Margin="0,0,20,0">
+                                    <Border.Effect>
+                                        <DropShadowEffect BlurRadius="24" ShadowDepth="6" Opacity="0.35" Color="#1E1B4B"/>
+                                    </Border.Effect>
+                                    <Image Source="/Reusual;component/Assets/logo.png" RenderOptions.BitmapScalingMode="HighQuality"/>
+                                </Border>
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock Text="归常" Foreground="White" FontSize="24" FontWeight="Bold"/>
+                                    <TextBlock Text="Reusual" Foreground="#CCFFFFFF" FontSize="13" Margin="0,2,0,8"/>
+                                    <Border Background="#33FFFFFF" CornerRadius="10" Padding="10,2" HorizontalAlignment="Left">
+                                        <TextBlock Text="{Binding AppVersion}" Foreground="White" FontSize="12" FontWeight="SemiBold"/>
+                                    </Border>
+                                </StackPanel>
+                            </DockPanel>
+                        </Grid>
+                        <StackPanel Margin="24,18,24,22">
+                            <TextBlock Text="当设备有异常，让一切回归正常。" Style="{StaticResource Text.H3}" FontSize="15" Margin="0,0,0,10"/>
+                            <TextBlock Style="{StaticResource Text.Secondary}" TextWrapping="Wrap" LineHeight="21">
+                                专门处理蓝牙和打印机的各种毛病：诊断、修复、离线驱动、任务队列管理与诊断报告，全部在一个窗口完成。改动过的设置会记下原值，可以在“时间线与撤销”里逐项恢复；删除设备实例、安装驱动无法逐项撤销，靠系统还原点回退。
+                            </TextBlock>
+                            <Grid Margin="0,16,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="80"/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition/><RowDefinition/><RowDefinition/><RowDefinition/>
+                                </Grid.RowDefinitions>
+                                <TextBlock Text="程序目录" Style="{StaticResource Text.Caption}" Margin="0,4"/>
+                                <TextBlock x:Name="BaseDirText" Grid.Column="1" Style="{StaticResource Text.Mono}" TextTrimming="CharacterEllipsis" Margin="0,4"/>
+                                <TextBlock Grid.Row="1" Text="驱动目录" Style="{StaticResource Text.Caption}" Margin="0,4"/>
+                                <TextBlock x:Name="DriversDirText" Grid.Row="1" Grid.Column="1" Style="{StaticResource Text.Mono}" TextTrimming="CharacterEllipsis" Margin="0,4"/>
+                                <TextBlock Grid.Row="2" Text="运行环境" Style="{StaticResource Text.Caption}" Margin="0,4"/>
+                                <TextBlock x:Name="RuntimeText" Grid.Row="2" Grid.Column="1" Style="{StaticResource Text.Mono}" TextTrimming="CharacterEllipsis" Margin="0,4"/>
+                                <TextBlock Grid.Row="3" Text="当前权限" Style="{StaticResource Text.Caption}" Margin="0,4"/>
+                                <TextBlock Grid.Row="3" Grid.Column="1" Text="{Binding PermissionText}" Style="{StaticResource Text.Base}" Margin="0,4"/>
+                            </Grid>
+                            <WrapPanel Margin="0,16,0,0">
+                                <Button Content="报告目录" Tag="&#xE9F9;" Style="{StaticResource Btn.Secondary}" Click="OpenReports_Click" Margin="0,0,8,8"/>
+                                <Button Content="备份目录" Tag="&#xE8F1;" Style="{StaticResource Btn.Secondary}" Click="OpenBackups_Click" Margin="0,0,8,8"/>
+                                <Button Content="日志目录" Tag="&#xE8A5;" Style="{StaticResource Btn.Secondary}" Click="OpenLogs_Click" Margin="0,0,8,8"/>
+                                <Button Content="以管理员身份重启" Tag="&#xE7EF;" Style="{StaticResource Btn.Primary}" Click="Elevate_Click" Margin="0,0,8,8"
+                                        Visibility="{Binding IsNotAdmin, Converter={StaticResource BoolToVis}}"/>
+                            </WrapPanel>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+
+                <!-- 安全说明 -->
+                <Border Style="{StaticResource Card}" Margin="0,20,0,0">
+                    <StackPanel>
+                        <ContentControl Style="{StaticResource CardHeader}" Tag="&#xE83D;" Content="安全与隐私"/>
+                        <TextBlock Style="{StaticResource Text.Secondary}" TextWrapping="Wrap" LineHeight="21">
+                            • 全部操作在本机完成，不上传任何数据；只有在你同意时才会从 Intel 官方地址下载驱动。<LineBreak/>
+                            • 服务启动类型、电源设置、打印机属性、共享打印相关设置在修改时会记下原值，可以逐项撤销。<LineBreak/>
+                            • 删除驱动包前会先导出备份，导出失败就不删除；清理蓝牙历史实例后，那些设备需要重新配对。<LineBreak/>
+                            • 清空打印队列或缓存后，被取消的打印任务无法找回。<LineBreak/>
+                            • 运行 Intel 安装包前会校验数字签名，签名不是 Intel 就拒绝运行；HP 安装包签名无效时会在日志中警告。<LineBreak/>
+                            • 仅允许删除第三方驱动包（oemN.inf），系统自带驱动不受影响。
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</UserControl>
