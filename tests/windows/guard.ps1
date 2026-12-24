@@ -1,4 +1,4 @@
-﻿# 后台守护：停掉打印服务，等右下角弹出提醒，再用全局快捷键 Ctrl+Alt+R 修复
+﻿# 后台守护：以 --tray 冷启动（主窗口从未打开），停掉打印服务，等右下角弹出提醒，再用全局快捷键 Ctrl+Alt+R 修复
 param([string]$Out = 'shots', [switch]$Force)
 if (-not $env:CI -and -not $Force) { throw '这个脚本会停止本机的打印服务。确认要在这台电脑上运行时请加 -Force。' }
 . "$PSScriptRoot/common.ps1"
@@ -29,6 +29,9 @@ if ($found) {
     Check ((Get-Service Spooler).Status -eq 'Running') 'Ctrl+Alt+R 修复了打印服务'
 }
 Start-Sleep 2; Save-Desktop (Join-Path $out 'desktop-after.png')
+# 正常退出时程序才会保存日志；这里直接结束进程，所以从历史记录里看它做了什么
+$history = Join-Path $data 'history.jsonl'
+if ($script:Failures -and (Test-Path $history)) { Write-Host '--- 程序的历史记录（最后 10 条）'; Get-Content $history -Encoding utf8 -Tail 10 }
 if (-not $p.HasExited) { $p.Kill() }
 Start-Service Spooler
 Finish

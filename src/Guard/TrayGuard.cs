@@ -248,9 +248,7 @@ namespace Reusual.Guard
             var state = AppState.Instance;
             // 点“修复”就是确认：没有管理员权限时直接弹系统的 UAC，提权后自动执行这一项
             if (!state.IsAdmin) { state.RelaunchAsAdmin(page, action); return; }
-            _openMain();
-            state.Ui?.Navigate(page);
-            _ = state.RunNamedAsync(action);
+            ((App)Application.Current).ShowMainAndRun(page, action);
         }
 
         public void Dispose()

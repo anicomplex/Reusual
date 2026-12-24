@@ -53,6 +53,16 @@ namespace Reusual
             window.Show();
         }
 
+        /// <summary>显示主窗口并执行一个固定动作（来自守护提醒或托盘菜单）。</summary>
+        public void ShowMainAndRun(string page, string action)
+        {
+            // 窗口第一次打开时会自动体检并占住任务，后发起的修复会被拒绝；所以把动作交给窗口，由它代替体检执行
+            if (!(MainWindow is MainWindow)) { OpenMain(page, action); return; }
+            ShowMain();
+            AppState.Instance.Ui?.Navigate(page);
+            _ = AppState.Instance.RunNamedAsync(action);
+        }
+
         public void ShowMain()
         {
             if (!(MainWindow is MainWindow w)) { OpenMain("dashboard"); return; }
